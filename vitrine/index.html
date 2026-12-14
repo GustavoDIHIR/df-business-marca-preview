@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DF Business — Ambiente Local de Preview da Vitrine</title>
+    <title>DF Business — Gestão Empresarial, Tecnologia e Soluções B2B</title>
     <meta
       name="description"
-      content="Ambiente local de homologação visual, Design System oficial v1.1 e prototipagem da nova vitrine corporativa B2B da DF Business Ltda. (dfbusiness.com.br)."
+      content="Há mais de 6 anos atendendo instituições públicas, privadas e fundações de apoio com gestão financeira, consultoria administrativa, fornecimento de TI e soluções inovadoras B2B."
     />
-    <meta property="og:title" content="DF Business — Tecnologia, Comércio e Soluções B2B" />
+    <meta property="og:title" content="DF Business — Gestão Empresarial e Soluções Inovadoras B2B" />
     <meta
       property="og:description"
-      content="Vitrine corporativa limpa da DF Business Ltda. para empresas, fundações e projetos de inovação."
+      content="Vitrine corporativa limpa da DF Business Ltda. — tecnologia, fornecimento estratégico e consultoria para instituições exigentes."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,124 +20,849 @@
       rel="stylesheet"
     />
     <link rel="icon" type="image/svg+xml" href="./assets/brand/logos/df-business-favicon.svg" />
-    <script type="module" crossorigin src="./assets/index-C5gsdteY.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CCupEOOL.css">
+    <script type="module" crossorigin src="./assets/main-CLfksLA0.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/tokens-D0x22FoM.js">
+    <link rel="stylesheet" crossorigin href="./assets/tokens-Nc7HP7sA.css">
+    <link rel="stylesheet" crossorigin href="./assets/main-BjEdmTjc.css">
   </head>
   <body>
-    <header class="site-header">
+    <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+    <header class="site-header" id="topo">
       <div class="df-container header-inner">
-        <a class="brand-link" href="#inicio" aria-label="DF Business — Página inicial">
+        <a class="brand-link" href="#topo" aria-label="DF Business — Início">
           <img
             src="./assets/brand/logos/df-business-horizontal.svg"
-            alt="Logotipo DF Business"
-            width="196"
-            height="43"
+            alt="DF Business"
+            width="176"
+            height="39"
           />
         </a>
-        <nav aria-label="Navegação principal">
+
+        <nav class="main-nav" aria-label="Navegação principal">
           <ul class="nav-list">
-            <li><a href="#frentes">Frentes</a></li>
-            <li><a href="#design-system">Design System</a></li>
-            <li><a href="../">Brand Book v1.1</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#inovacoes-mercado">Inovações e Mercado</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="../">Brand Book</a></li>
           </ul>
         </nav>
+
+        <div class="header-actions">
+          <a class="btn-portal" href="./gestao.html" title="Acesso restrito com usuário e senha">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span>Gestão DF</span>
+          </a>
+          <a class="df-btn df-btn--primary" href="#cotacao">Solicitar cotação</a>
+          <button
+            class="mobile-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="menu-mobile"
+            aria-label="Abrir menu de navegação"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
       </div>
+
+      <nav class="mobile-nav" id="menu-mobile" aria-label="Navegação móvel" hidden>
+        <a href="#servicos">Serviços</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#inovacoes-mercado">Inovações e Mercado</a>
+        <a href="#sobre">Sobre</a>
+        <a href="../">Brand Book</a>
+        <a href="./gestao.html">Acesso Restrito · Gestão DF Business</a>
+        <a class="df-btn df-btn--primary" href="#cotacao">Solicitar cotação</a>
+      </nav>
     </header>
 
-    <main id="inicio">
-      <section class="hero">
+    <main id="conteudo-principal">
+      <!-- HERO ARQUITETURAL -->
+      <section class="hero-stage">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="df-container hero-layout">
+          <div class="hero-copy">
+            <div class="hero-pill">
+              <span class="hero-pill-dot" aria-hidden="true"></span>
+              Instituições Públicas, Privadas e Fundações de Apoio
+            </div>
+            <h1>Gestão empresarial e fornecimento tecnológico com precisão operacional.</h1>
+            <p class="hero-lead">
+              Há mais de 6 anos, a <strong>DF Business</strong> apoia institutos de pesquisa,
+              fundações e empresas com consultoria financeira, fornecimento de TI corporativa e
+              operações rastreadas de ponta a ponta — agora em uma vitrine limpa, sem anúncios e
+              integrada ao nosso sistema de gestão.
+            </p>
+            <div class="hero-actions">
+              <a class="df-btn df-btn--primary df-btn-lg" href="#cotacao">Iniciar cotação B2B</a>
+              <a class="btn-hero-ghost" href="./gestao.html">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                Ver prévia do Gestão DF (Login)
+              </a>
+            </div>
+            <dl class="hero-metrics">
+              <div>
+                <dt>Atuação consolidada</dt>
+                <dd>+6 anos</dd>
+              </div>
+              <div>
+                <dt>Linhas de fornecimento</dt>
+                <dd>9 categorias</dd>
+              </div>
+              <div>
+                <dt>Vitrine corporativa</dt>
+                <dd>0% anúncios</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- PEÇA VISUAL CENTRAL: Painel Operacional inspirado nas 3 barras ascendentes -->
+          <aside class="hero-visual" aria-label="Arquitetura operacional DF Business em 3 pilares">
+            <div class="op-panel">
+              <div class="op-panel-head">
+                <div class="op-brand">
+                  <img
+                    src="./assets/brand/logos/df-business-simbolo.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                    aria-hidden="true"
+                  />
+                  <span>Operação Integrada DF Business</span>
+                </div>
+                <span class="op-status">Vitrine ↔ Gestão</span>
+              </div>
+
+              <div class="op-stages">
+                <div class="op-stage">
+                  <div class="op-bar op-bar-1" aria-hidden="true"></div>
+                  <div>
+                    <strong>1. Diagnóstico e Escopo</strong>
+                    <p>Levantamento técnico de TI, gestão financeira ou compras sob Lei 8.958 e FINEP.</p>
+                  </div>
+                </div>
+                <div class="op-stage">
+                  <div class="op-bar op-bar-2" aria-hidden="true"></div>
+                  <div>
+                    <strong>2. Cotação e Compliance</strong>
+                    <p>Memória de cálculo precisa (DIFAL, impostos e especificações oficiais de fabricantes).</p>
+                  </div>
+                </div>
+                <div class="op-stage">
+                  <div class="op-bar op-bar-3" aria-hidden="true"></div>
+                  <div>
+                    <strong>3. Entrega e Rastreabilidade</strong>
+                    <p>Fluxo acompanhado internamente no Gestão DF Business do orçamento à nota fiscal.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="op-footer">
+                <div>
+                  <span class="op-foot-label">Ambiente operacional exclusivo</span>
+                  <strong class="op-foot-val">gestao.dfbusiness.com.br</strong>
+                </div>
+                <a class="op-foot-link" href="./gestao.html">Acessar prévia</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- CLIENTES REAIS ATENDIDOS -->
+      <section class="clients-band" aria-labelledby="titulo-clientes">
         <div class="df-container">
-          <span class="df-accent-bar" aria-hidden="true"></span>
-          <p class="eyebrow">DF Business Ltda. · Design System v1.1</p>
-          <h1>Vitrine Corporativa B2B — Base de Construção</h1>
-          <p class="lead">
-            Ambiente local configurado com a identidade oficial vetorizada em outlines, contraste
-            WCAG 2.2 AA verificado e zero propagandas para homologar
-            <strong>dfbusiness.com.br</strong> antes da publicação no tema filho
-            <code>astra-child</code>.
-          </p>
-          <div class="hero-actions">
-            <a class="df-btn df-btn--primary" href="#frentes">Ver frentes da vitrine</a>
-            <a class="df-btn df-btn--secondary" href="#design-system">Explorar paleta oficial</a>
+          <div class="clients-header">
+            <h2 id="titulo-clientes">Instituições e empresas atendidas pela DF Business</h2>
+            <p>Confiança construída em projetos de alta exigência técnica e regulatória.</p>
+          </div>
+          <ul class="clients-grid">
+            <li class="client-chip">
+              <strong>INPE</strong>
+              <span>Pesquisa Espacial</span>
+            </li>
+            <li class="client-chip">
+              <strong>FUNCATE</strong>
+              <span>Fundação de Apoio</span>
+            </li>
+            <li class="client-chip">
+              <strong>FURNAS</strong>
+              <span>Energia e Infraestrutura</span>
+            </li>
+            <li class="client-chip">
+              <strong>FCMF</strong>
+              <span>Fundação Casimiro Montenegro</span>
+            </li>
+            <li class="client-chip">
+              <strong>IACIT</strong>
+              <span>Tecnologia e Defesa</span>
+            </li>
+            <li class="client-chip">
+              <strong>CGPDI</strong>
+              <span>Pesquisa e Inovação</span>
+            </li>
+            <li class="client-chip">
+              <strong>TRT-2ª Região</strong>
+              <span>Setor Público · Justiça</span>
+            </li>
+            <li class="client-chip">
+              <strong>TRE-SP</strong>
+              <span>Setor Público · Eleitoral</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SERVIÇOS ESPECIALIZADOS (SELETOR INTERATIVO ASSIMÉTRICO) -->
+      <section class="section" id="servicos" aria-labelledby="titulo-servicos">
+        <div class="df-container">
+          <div class="section-head">
+            <div>
+              <span class="df-accent-bar" aria-hidden="true"></span>
+              <h2 id="titulo-servicos">Serviços especializados para operações exigentes</h2>
+            </div>
+            <p class="section-sub">
+              Selecione uma frente de atuação para ver o escopo detalhado, entregáveis e como
+              conduzimos cada demanda.
+            </p>
+          </div>
+
+          <div class="services-workbench">
+            <div class="service-tabs" role="tablist" aria-label="Áreas de serviço DF Business">
+              <button
+                class="service-tab is-active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-service="ti-publico"
+              >
+                <span class="service-tab-idx">01</span>
+                <span class="service-tab-copy">
+                  <strong>Soluções Tecnológicas</strong>
+                  <span>Setor público, fundações e empresas</span>
+                </span>
+              </button>
+              <button
+                class="service-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-service="fornecimento"
+              >
+                <span class="service-tab-idx">02</span>
+                <span class="service-tab-copy">
+                  <strong>Fornecimento de Serviços e Materiais</strong>
+                  <span>Compras corporativas e projetos FINEP</span>
+                </span>
+              </button>
+              <button
+                class="service-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-service="gestao-financeira"
+              >
+                <span class="service-tab-idx">03</span>
+                <span class="service-tab-copy">
+                  <strong>Gestão Financeira</strong>
+                  <span>Tesouraria, orçamento, tributação e fluxo</span>
+                </span>
+              </button>
+              <button
+                class="service-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-service="planejamento"
+              >
+                <span class="service-tab-idx">04</span>
+                <span class="service-tab-copy">
+                  <strong>Planejamento Organizacional</strong>
+                  <span>Estratégia, metas e estrutura tática</span>
+                </span>
+              </button>
+              <button
+                class="service-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-service="consultoria"
+              >
+                <span class="service-tab-idx">05</span>
+                <span class="service-tab-copy">
+                  <strong>Consultoria Administrativa</strong>
+                  <span>Processos internos e eficiência decisória</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="service-detail" id="service-detail-panel" role="tabpanel" aria-live="polite">
+              <div class="service-detail-top">
+                <span class="df-badge df-badge--info" id="svc-tag">Infraestrutura &amp; TI</span>
+                <h3 id="svc-title">Soluções Tecnológicas para o Setor Público e Empresarial</h3>
+                <p id="svc-desc">
+                  Fornecimento e especificação técnica de informática corporativa, estações de
+                  trabalho, servidores e infraestrutura para órgãos públicos, institutos de P&amp;D
+                  e empresas privadas com rigor documental e garantia oficial.
+                </p>
+              </div>
+              <ul class="service-bullets" id="svc-bullets">
+                <li>Especificação técnica aderente a editais, termos de referência e projetos FINEP</li>
+                <li>Equipamentos originais com garantia oficial dos principais fabricantes globais</li>
+                <li>Suporte na cotação detalhada, prazos realistas e acompanhamento logístico</li>
+              </ul>
+              <div class="service-detail-foot">
+                <div class="service-fit">
+                  <span>Ideal para</span>
+                  <strong id="svc-fit">Órgãos Públicos, Fundações (Lei 8.958) e Empresas B2B</strong>
+                </div>
+                <button class="df-btn df-btn--brand" type="button" id="svc-quote-btn">
+                  Cotar esta frente
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      <section id="frentes" class="section">
+      <!-- PRODUTOS & FABRICANTES (BENTO INTERATIVO COM CARRINHO DE COTAÇÃO) -->
+      <section class="section section-alt" id="produtos" aria-labelledby="titulo-produtos">
         <div class="df-container">
-          <h2>Frentes previstas para a vitrine</h2>
-          <div class="card-grid">
-            <article class="df-card">
-              <h3>Serviços</h3>
-              <p>Apresentação clara de consultoria, tecnologia e suporte para operações B2B.</p>
+          <div class="section-head">
+            <div>
+              <span class="df-accent-bar" aria-hidden="true"></span>
+              <h2 id="titulo-produtos">Portfólio de produtos B2B e marcas homologadas</h2>
+            </div>
+            <p class="section-sub">
+              De estações de trabalho e servidores a redes, projeção e suprimentos corporativos.
+              Marque as linhas desejadas para preencher automaticamente sua cotação.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrar categorias de produtos">
+            <button class="filter-pill is-active" type="button" data-prod-filter="todos">
+              Todas as linhas (9)
+            </button>
+            <button class="filter-pill" type="button" data-prod-filter="computacao">
+              Computação &amp; TI
+            </button>
+            <button class="filter-pill" type="button" data-prod-filter="infra">
+              Infraestrutura &amp; Redes
+            </button>
+            <button class="filter-pill" type="button" data-prod-filter="escritorio">
+              Áudio, Vídeo &amp; Escritório
+            </button>
+          </div>
+
+          <div class="bento-grid" id="produtos-grid">
+            <article class="bento-card bento-featured" data-prod-cat="computacao">
+              <div class="bento-meta">
+                <span>Alta performance</span>
+                <button class="chip-add" type="button" data-add-item="Workstations Corporativas">
+                  + Incluir na cotação
+                </button>
+              </div>
+              <h3>Workstations</h3>
+              <p>
+                Estações certificadas para engenharia, modelagem 3D, pesquisa científica, IA local e
+                processamento intensivo com garantia on-site.
+              </p>
             </article>
-            <article class="df-card">
-              <h3>Produtos</h3>
-              <p>Catálogo institucional limpo focado em soluções para empresas e fundações.</p>
+
+            <article class="bento-card" data-prod-cat="computacao">
+              <div class="bento-meta">
+                <span>Estações corporativas</span>
+                <button class="chip-add" type="button" data-add-item="Notebooks e Computadores">
+                  + Cotar
+                </button>
+              </div>
+              <h3>Notebooks e Computadores</h3>
+              <p>Linhas empresariais duráveis para equipes híbridas, administrativas e técnicas.</p>
             </article>
-            <article class="df-card">
-              <h3>Lab &amp; Inovação</h3>
-              <p>Espaço dedicado a projetos de pesquisa, desenvolvimento e ecossistema DF.</p>
+
+            <article class="bento-card" data-prod-cat="infra">
+              <div class="bento-meta">
+                <span>Datacenter &amp; Backup</span>
+                <button class="chip-add" type="button" data-add-item="Servidores e Storage">
+                  + Cotar
+                </button>
+              </div>
+              <h3>Servidores e Storage</h3>
+              <p>Servidores em torre/rack, armazenamento redundante e continuidade operacional.</p>
+            </article>
+
+            <article class="bento-card" data-prod-cat="computacao">
+              <div class="bento-meta">
+                <span>Ergonomia &amp; Cor</span>
+                <button class="chip-add" type="button" data-add-item="Monitores Profissionais">
+                  + Cotar
+                </button>
+              </div>
+              <h3>Monitores</h3>
+              <p>Painéis IPS Full HD, QHD e 4K com ajuste ergonômico para longas jornadas.</p>
+            </article>
+
+            <article class="bento-card" data-prod-cat="infra">
+              <div class="bento-meta">
+                <span>Conectividade</span>
+                <button class="chip-add" type="button" data-add-item="Equipamentos de Redes">
+                  + Cotar
+                </button>
+              </div>
+              <h3>Redes</h3>
+              <p>Switches gerenciáveis, access points corporativos, racks e cabeamento estruturado.</p>
+            </article>
+
+            <article class="bento-card" data-prod-cat="infra">
+              <div class="bento-meta">
+                <span>Proteção &amp; Voz</span>
+                <button class="chip-add" type="button" data-add-item="Comunicações e Segurança">
+                  + Cotar
+                </button>
+              </div>
+              <h3>Comunicações e Segurança</h3>
+              <p>Telefonia IP, videoconferência, controle de acesso e monitoramento corporativo.</p>
+            </article>
+
+            <article class="bento-card" data-prod-cat="escritorio">
+              <div class="bento-meta">
+                <span>Salas &amp; Auditórios</span>
+                <button class="chip-add" type="button" data-add-item="Projetores Corporativos">
+                  + Cotar
+                </button>
+              </div>
+              <h3>Projetores</h3>
+              <p>Projeção de alto brilho para salas de reunião, treinamento e auditórios.</p>
+            </article>
+
+            <article class="bento-card" data-prod-cat="escritorio">
+              <div class="bento-meta">
+                <span>Output &amp; Periféricos</span>
+                <button class="chip-add" type="button" data-add-item="Impressoras e Acessórios">
+                  + Cotar
+                </button>
+              </div>
+              <h3>Impressoras e Acessórios</h3>
+              <p>Multifuncionais corporativas, suprimentos originais, docks e periféricos.</p>
+            </article>
+
+            <article class="bento-card" data-prod-cat="escritorio">
+              <div class="bento-meta">
+                <span>Operação diária</span>
+                <button class="chip-add" type="button" data-add-item="Materiais de Escritório e Papelaria">
+                  + Cotar
+                </button>
+              </div>
+              <h3>Materiais de Escritório e Papelaria</h3>
+              <p>Fornecimento recorrente e organizado para rotinas administrativas e institucionais.</p>
+            </article>
+          </div>
+
+          <!-- MARCAS PARCEIRAS REAIS -->
+          <div class="partners-strip">
+            <span class="partners-label">Principais fabricantes atendidos</span>
+            <ul class="partners-list">
+              <li>Lenovo</li>
+              <li>Dell</li>
+              <li>HP</li>
+              <li>LG</li>
+              <li>BenQ</li>
+              <li>Samsung</li>
+              <li>Intelbras</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- INOVAÇÕES E MERCADO (SUBSTITUI DF INSIGHTS) -->
+      <section class="section" id="inovacoes-mercado" aria-labelledby="titulo-inovacoes">
+        <div class="df-container">
+          <div class="section-head">
+            <div>
+              <span class="df-accent-bar" aria-hidden="true"></span>
+              <h2 id="titulo-inovacoes">Inovações e Mercado</h2>
+            </div>
+            <p class="section-sub">
+              Análises práticas sobre gestão para fundações de apoio, marcos regulatórios (FINEP e
+              Lei 8.958), automação, IA aplicada e tendências que orientam decisões B2B.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filtrar publicações de Inovações e Mercado">
+            <button class="filter-pill is-active" type="button" data-art-filter="todos">
+              Todas as pautas
+            </button>
+            <button class="filter-pill" type="button" data-art-filter="fundacoes">
+              Fundações &amp; Lei 8.958
+            </button>
+            <button class="filter-pill" type="button" data-art-filter="tecnologia">
+              Tecnologia &amp; IA
+            </button>
+            <button class="filter-pill" type="button" data-art-filter="mercado">
+              Mercado &amp; Estratégia
+            </button>
+          </div>
+
+          <div class="editorial-layout" id="artigos-grid">
+            <article class="editorial-lead" data-art-cat="tecnologia">
+              <span class="df-badge df-badge--info">Destaque · Tecnologia &amp; IA</span>
+              <h3>Inteligência artificial e automação: como essas tecnologias transformam operações reais</h3>
+              <p>
+                IA e automação elevam produtividade, padronização e capacidade analítica quando
+                aplicadas a gargalos concretos — com processos bem definidos, rastreabilidade e
+                validação humana nos pontos críticos.
+              </p>
+              <button
+                class="editorial-read-btn"
+                type="button"
+                data-article-id="ia-automacao"
+              >
+                Ler resumo executivo
+              </button>
+            </article>
+
+            <div class="editorial-list">
+              <article class="editorial-item" data-art-cat="fundacoes">
+                <div>
+                  <span class="editorial-tag">Fundações &amp; FINEP</span>
+                  <h3>Prestação de Contas FINEP para Fundações de Apoio</h3>
+                  <p>
+                    Rigor documental, rastreabilidade de aquisições e transparência na execução de
+                    projetos financiados.
+                  </p>
+                </div>
+                <button class="editorial-link" type="button" data-article-id="finep">
+                  Abrir resumo
+                </button>
+              </article>
+
+              <article class="editorial-item" data-art-cat="fundacoes">
+                <div>
+                  <span class="editorial-tag">Aspectos Normativos</span>
+                  <h3>Dispensa de Licitação para Fundações de Apoio</h3>
+                  <p>
+                    Critérios legais, pesquisa de preços estruturada e segurança jurídica em compras
+                    de P&amp;D e inovação.
+                  </p>
+                </div>
+                <button class="editorial-link" type="button" data-article-id="dispensa">
+                  Abrir resumo
+                </button>
+              </article>
+
+              <article class="editorial-item" data-art-cat="fundacoes">
+                <div>
+                  <span class="editorial-tag">Legislação</span>
+                  <h3>Lei 8.958/1994 Atualizada e Implicações Práticas</h3>
+                  <p>
+                    Como as regras de relacionamento entre ICTs e fundações impactam contratações e
+                    fornecimento técnico.
+                  </p>
+                </div>
+                <button class="editorial-link" type="button" data-article-id="lei-8958">
+                  Abrir resumo
+                </button>
+              </article>
+
+              <article class="editorial-item" data-art-cat="tecnologia">
+                <div>
+                  <span class="editorial-tag">Dados &amp; Decisão</span>
+                  <h3>Ciência de Dados para Tomada de Decisão Empresarial</h3>
+                  <p>
+                    Uso de indicadores financeiros e operacionais para reduzir risco e ampliar
+                    previsibilidade de margem.
+                  </p>
+                </div>
+                <button class="editorial-link" type="button" data-article-id="dados">
+                  Abrir resumo
+                </button>
+              </article>
+
+              <article class="editorial-item" data-art-cat="mercado">
+                <div>
+                  <span class="editorial-tag">Mercado &amp; ESG</span>
+                  <h3>Sustentabilidade, Tecnologia Verde e Eficiência em TI</h3>
+                  <p>
+                    Ciclo de vida de equipamentos corporativos, consumo energético e compras
+                    responsáveis no setor público e privado.
+                  </p>
+                </div>
+                <button class="editorial-link" type="button" data-article-id="verde">
+                  Abrir resumo
+                </button>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE & VALORES -->
+      <section class="section section-dark" id="sobre" aria-labelledby="titulo-sobre">
+        <div class="df-container about-grid">
+          <div>
+            <span class="df-accent-bar" aria-hidden="true"></span>
+            <h2 id="titulo-sobre">Mais de 6 anos conectando gestão, tecnologia e entrega confiável.</h2>
+            <p class="about-lead">
+              A <strong>DF Business Ltda.</strong> apoia instituições públicas, privadas e do
+              terceiro setor com experiência comprovada em gestão financeira, consultoria
+              administrativa e fornecimento estratégico de materiais e equipamentos de TI.
+            </p>
+            <p class="about-body">
+              Nosso compromisso é sustentar decisões seguras, reduzir riscos operacionais e entregar
+              propostas técnicas claras — com a mesma transparência refletida nesta nova vitrine
+              institucional e no software interno <strong>Gestão DF Business</strong>.
+            </p>
+          </div>
+
+          <div class="pillars-stack">
+            <article class="pillar-card">
+              <span class="pillar-dot dot-cyan" aria-hidden="true"></span>
+              <div>
+                <h3>Inovação</h3>
+                <p>
+                  Soluções tecnológicas, automação e fornecimento de alta performance para destravar
+                  operações reais.
+                </p>
+              </div>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-dot dot-teal" aria-hidden="true"></span>
+              <div>
+                <h3>Transparência</h3>
+                <p>
+                  Relações claras, números rastreáveis, conformidade documental e comunicação direta
+                  em cada cotação.
+                </p>
+              </div>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-dot dot-mint" aria-hidden="true"></span>
+              <div>
+                <h3>Comprometimento</h3>
+                <p>
+                  Acompanhamento rigoroso do orçamento inicial à entrega final, com foco absoluto na
+                  qualidade do projeto.
+                </p>
+              </div>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="design-system" class="section section-subtle">
-        <div class="df-container">
-          <h2>Paleta Institucional DF Business (WCAG 2.2 AA)</h2>
-          <div class="swatch-grid">
-            <div class="swatch swatch-night">
-              <strong>Azul Noite DF</strong>
-              <span>#0F2147</span>
-            </div>
-            <div class="swatch swatch-navy">
-              <strong>Azul DF Profundo</strong>
-              <span>#1A3B7A</span>
-            </div>
-            <div class="swatch swatch-blue">
-              <strong>Azul Ação Digital</strong>
-              <span>#1D5FD6</span>
-            </div>
-            <div class="swatch swatch-teal">
-              <strong>Turquesa AA</strong>
-              <span>#0B7275</span>
-            </div>
-            <div class="swatch swatch-cyan">
-              <strong>Ciano Tecnológico</strong>
-              <span>#2CB8E8</span>
-            </div>
-            <div class="swatch swatch-mint">
-              <strong>Menta Inovação</strong>
-              <span>#52D6B3</span>
+      <!-- PRÉVIA DO SISTEMA DE GESTÃO (CONVITE AO AMBIENTE AUTENTICADO) -->
+      <section class="section section-alt" aria-labelledby="titulo-sistema">
+        <div class="df-container system-teaser">
+          <div class="system-teaser-copy">
+            <span class="df-badge df-badge--success">Ecossistema Próprio · Acesso Restrito</span>
+            <h2 id="titulo-sistema">Gestão DF Business: operação interna protegida por login</h2>
+            <p>
+              Diferente da vitrine pública, o <strong>Gestão DF Business</strong>
+              (<code>gestao.dfbusiness.com.br</code>) é o ambiente interno exclusivo da equipe —
+              acessível apenas mediante autenticação com usuário e senha. Ele recebe automaticamente
+              cada solicitação enviada aqui no site e conduz todo o ciclo:
+            </p>
+            <ol class="flow-steps">
+              <li><strong>Triagem unificada</strong> de solicitações vindas do Site e E-mail</li>
+              <li><strong>Cotação automática por item</strong> com fallback manual e minuta de RFQ</li>
+              <li><strong>Memória de Cálculo (DIFAL / Gross-up)</strong> e 9 gates de validação (G0–G8)</li>
+              <li><strong>Checagem humana obrigatória</strong>, Proposta DOCX, Pedidos, Logística e DRE</li>
+            </ol>
+            <a class="df-btn df-btn--brand df-btn-lg" href="./gestao.html">
+              Abrir prévia autenticada do Gestão DF Business
+            </a>
+          </div>
+
+          <div class="system-teaser-card" aria-hidden="true">
+            <div class="lock-showcase">
+              <div class="lock-icon-ring">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <strong>gestao.dfbusiness.com.br</strong>
+              <p>Acesso autenticado por usuário e senha · Empresa única DF Business Ltda.</p>
+              <div class="lock-pills">
+                <span>Triagem Site</span>
+                <span>Cotação &amp; RFQ</span>
+                <span>Gates G0–G8</span>
+                <span>Financeiro &amp; DRE</span>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="status" class="section">
-        <div class="df-container">
-          <h2>Status do Studio Local</h2>
-          <p>
-            Tokens sincronizados entre <code>identidade-visual/design-system/tokens.css</code>,
-            <code>wp-theme/astra-child/assets/css/tokens.css</code> e <code>preview-site/</code>.
-          </p>
+      <!-- FORMULÁRIO DE COTAÇÃO INTEGRADO (DISPARO DUPLO AO VIVO NA PRÉVIA) -->
+      <section class="section" id="cotacao" aria-labelledby="titulo-cotacao">
+        <div class="df-container quote-layout">
+          <div class="quote-intro">
+            <span class="df-accent-bar" aria-hidden="true"></span>
+            <h2 id="titulo-cotacao">Solicite uma cotação ou converse com a equipe</h2>
+            <p>
+              Preencha os dados da sua demanda. Na versão final integrada, o envio dispara
+              simultaneamente o <strong>e-mail comercial oficial</strong> e cria o registro na
+              <strong>fila de triagem do Gestão DF Business</strong>.
+            </p>
+            <div class="selected-bag" id="selected-bag" hidden>
+              <div class="selected-bag-head">
+                <strong>Itens marcados no portfólio</strong>
+                <button class="btn-clear-bag" type="button" id="clear-bag-btn">Limpar</button>
+              </div>
+              <ul class="selected-bag-list" id="selected-bag-list"></ul>
+            </div>
+            <div class="quote-note">
+              <strong>Teste ponta a ponta nesta prévia:</strong> envie uma cotação fictícia aqui e
+              depois entre no <a href="./gestao.html">Gestão DF Business</a> com usuário e senha
+              para vê-la aparecer na fila de triagem em tempo real.
+            </div>
+          </div>
+
+          <form class="quote-form" id="quote-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="q-nome">Nome completo *</label>
+                <input id="q-nome" name="nome" type="text" required placeholder="Ex.: Maria Oliveira" />
+              </div>
+              <div class="field">
+                <label for="q-empresa">Empresa, Fundação ou Órgão *</label>
+                <input
+                  id="q-empresa"
+                  name="empresa"
+                  type="text"
+                  required
+                  placeholder="Ex.: FUNCATE / Empresa Ltda."
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="q-email">E-mail corporativo *</label>
+                <input
+                  id="q-email"
+                  name="email"
+                  type="email"
+                  required
+                  placeholder="nome@instituicao.org.br"
+                />
+              </div>
+              <div class="field">
+                <label for="q-tel">Telefone / WhatsApp</label>
+                <input id="q-tel" name="telefone" type="tel" placeholder="(12) 99999-9999" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="q-categoria">Frente da demanda *</label>
+                <select id="q-categoria" name="categoria" required>
+                  <option value="Equipamentos de TI / Produtos B2B">Equipamentos de TI / Produtos B2B</option>
+                  <option value="Projeto FINEP / Fundação (Lei 8.958)">Projeto FINEP / Fundação (Lei 8.958)</option>
+                  <option value="Gestão Financeira e Consultoria">Gestão Financeira e Consultoria</option>
+                  <option value="Planejamento Organizacional">Planejamento Organizacional</option>
+                  <option value="Fornecimento de Serviços e Materiais">Fornecimento de Serviços e Materiais</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="q-cnpj">CNPJ (opcional)</label>
+                <input id="q-cnpj" name="cnpj" type="text" placeholder="00.000.000/0001-00" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="q-desc">Descrição da solicitação *</label>
+              <textarea
+                id="q-desc"
+                name="descricao"
+                rows="4"
+                required
+                placeholder="Informe quantidades, especificações técnicas, prazo desejado ou número de edital/projeto."
+              ></textarea>
+            </div>
+
+            <label class="checkbox-field">
+              <input id="q-lgpd" type="checkbox" required />
+              <span>
+                Concordo com o tratamento destes dados exclusivamente para retorno comercial pela
+                DF Business Ltda., conforme a LGPD.
+              </span>
+            </label>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+
+            <button class="df-btn df-btn--primary df-btn-lg form-submit" type="submit">
+              Enviar solicitação de cotação
+            </button>
+          </form>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <div class="df-container footer-inner">
-        <img
-          src="./assets/brand/logos/df-business-horizontal-branca.svg"
-          alt="DF Business"
-          width="164"
-          height="36"
-          loading="lazy"
-        />
-        <p>© 2026 DF Business Ltda. — Ambiente local de homologação visual.</p>
+      <div class="df-container footer-grid">
+        <div>
+          <img
+            src="./assets/brand/logos/df-business-horizontal-branca.svg"
+            alt="DF Business"
+            width="168"
+            height="37"
+            loading="lazy"
+          />
+          <p class="footer-desc">
+            Tecnologia, Comércio e Soluções B2B para instituições públicas, privadas e fundações de
+            apoio. Vitrine corporativa limpa — zero propagandas.
+          </p>
+        </div>
+        <div>
+          <strong>Navegação</strong>
+          <ul>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#inovacoes-mercado">Inovações e Mercado</a></li>
+            <li><a href="#sobre">Sobre a DF Business</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Ecossistema DF</strong>
+          <ul>
+            <li><a href="./gestao.html">Gestão DF Business (Login)</a></li>
+            <li><a href="../">Brand Book v1.1</a></li>
+            <li><a href="#cotacao">Solicitar Cotação</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="df-container footer-bottom">
+        <p>© 2026 DF Business Ltda. Todos os direitos reservados · Política de Privacidade (LGPD)</p>
       </div>
     </footer>
+
+    <!-- MODAL DE LEITURA PARA INOVAÇÕES E MERCADO -->
+    <dialog class="article-dialog" id="article-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <span class="df-badge df-badge--info" id="dialog-tag">Inovações e Mercado</span>
+        <button class="dialog-close" type="button" id="dialog-close" aria-label="Fechar resumo">
+          ✕
+        </button>
+      </div>
+      <h3 id="dialog-title">Título do artigo</h3>
+      <p id="dialog-body"></p>
+      <div class="dialog-foot">
+        <a class="df-btn df-btn--primary" href="#cotacao" id="dialog-cta">
+          Falar com a DF Business sobre este tema
+        </a>
+      </div>
+    </dialog>
 
   </body>
 </html>
