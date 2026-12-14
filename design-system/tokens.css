@@ -1,0 +1,216 @@
+/* ==========================================================================
+   DF Business — Design System Oficial (v1.1 · WCAG 2.2 AA Verificado)
+   Criado do zero para a identidade da DF Business Ltda.
+   Fonte única compartilhada entre:
+     1) df-business-site (Vitrine Institucional — dfbusiness.com.br)
+     2) gestao-df-business (Software Interno — gestao.dfbusiness.com.br)
+   ========================================================================== */
+
+:root {
+  /* 1. PALETA INSTITUCIONAL DA MARCA */
+  --df-navy-950: #09152e; /* Superfície ultra escura / rodapés */
+  --df-navy-900: #0f2147; /* Azul Noite DF — cabeçalhos escuros (AAA 15.8:1 no branco) */
+  --df-navy-800: #1a3b7a; /* Azul DF Profundo — cor-mãe do logotipo (AAA 10.8:1 no branco) */
+  --df-navy-700: #234e9e; /* Hover institucional escuro */
+  --df-blue-600: #1d5fd6; /* Azul Ação Digital — CTAs primários (AA 5.7:1 no branco) */
+  --df-blue-500: #256eeb; /* Destaque interativo */
+  --df-blue-100: #e8f3fc; /* Azul Claro Gelo — destaques suaves, seleção de linhas */
+  --df-blue-50: #f2f8fe; /* Tint sutil para cards informativos */
+
+  /* Cores do Símbolo (Tecnologia & Crescimento) */
+  --df-cyan-500: #2cb8e8; /* Ciano Tecnológico — base do degradê do símbolo */
+  --df-teal-500: #3ec9ce; /* Turquesa Ponte — meio do degradê do símbolo */
+  --df-mint-400: #52d6b3; /* Menta Inovação — topo do degradê do símbolo */
+  --df-teal-700: #0b7275; /* Turquesa AA — texto/badges sobre claro (5.7:1 branco / 5.1:1 tint) */
+  --df-teal-100: #e2f7f6; /* Tint turquesa suave */
+
+  /* Degradês Oficiais */
+  --df-grad-symbol: linear-gradient(135deg, #2cb8e8 0%, #3ec9ce 52%, #52d6b3 100%);
+  --df-grad-hero: linear-gradient(135deg, #09152e 0%, #0f2147 45%, #1a3b7a 100%);
+  --df-grad-accent: linear-gradient(90deg, #0f2147 0%, #1a3b7a 35%, #2cb8e8 72%, #52d6b3 100%);
+
+  /* 2. ESCALA NEUTRA (SUPERFÍCIES, TEXTOS E BORDAS) */
+  --df-ink-900: #141d2e; /* Texto principal (AAA 16.9:1 no branco) */
+  --df-ink-700: #334155; /* Subtítulos e texto de corpo secundário (AAA 10.4:1) */
+  --df-ink-600: #475569; /* Descrições e labels (AAA 7.6:1 no branco) */
+  --df-ink-500: #56667d; /* Metadados e legendas (AA 5.8:1 branco / 5.5:1 canvas) */
+  --df-border-300: #c2d0e2; /* Bordas de inputs e foco secundário */
+  --df-border-200: #d8e2ee; /* Bordas de cards, divisórias e tabelas */
+  --df-border-100: #e9eff6; /* Linhas suaves de grade */
+  --df-surface-canvas: #f5f8fc; /* Fundo geral de páginas e workspace */
+  --df-surface-card: #fff; /* Cards, modais, tabelas e formulários */
+  --df-surface-muted: #eef3f9; /* Cabeçalhos de tabela e estados inativos */
+
+  /* 3. CORES SEMÂNTICAS (OPERACIONAL & FEEDBACK — TODAS AA >= 4.9:1 EM BADGES) */
+  --df-success-700: #0b704d; /* 6.1:1 branco / 5.5:1 badge */
+  --df-success-100: #e6f7f1;
+  --df-success-300: #a7e3cd;
+  --df-warning-700: #945600; /* 5.8:1 branco / 5.4:1 badge */
+  --df-warning-100: #fef5e6;
+  --df-warning-300: #f7d494;
+  --df-danger-700: #c42b3b; /* 5.5:1 branco / 4.9:1 badge */
+  --df-danger-100: #fdecef;
+  --df-danger-300: #f5b7bf;
+  --df-info-700: #1d5fd6; /* 5.7:1 branco / 5.0:1 badge */
+  --df-info-100: #e8f1fd;
+  --df-info-300: #b3d0fa;
+
+  /* 4. PALETA DE VISUALIZAÇÃO DE DADOS (GESTÃO DF BUSINESS) */
+  --df-chart-1: #1a3b7a; /* Azul DF */
+  --df-chart-2: #2cb8e8; /* Ciano Tecnológico */
+  --df-chart-3: #0b7275; /* Turquesa AA */
+  --df-chart-4: #52d6b3; /* Menta Inovação */
+  --df-chart-5: #1d5fd6; /* Azul Ação */
+  --df-chart-6: #56667d; /* Ardósia Neutra */
+
+  /* 5. TIPOGRAFIA */
+  --df-font-display: 'Plus Jakarta Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --df-font-sans: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  --df-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --df-text-xs: 0.75rem; /* 12px */
+  --df-text-sm: 0.875rem; /* 14px */
+  --df-text-base: 1rem; /* 16px */
+  --df-text-lg: 1.125rem; /* 18px */
+  --df-text-xl: 1.25rem; /* 20px */
+  --df-text-2xl: 1.5rem; /* 24px */
+  --df-text-3xl: 1.875rem; /* 30px */
+  --df-text-4xl: 2.5rem; /* 40px */
+  --df-leading-tight: 1.2;
+  --df-leading-snug: 1.35;
+  --df-leading-normal: 1.55;
+
+  /* 6. ESPAÇAMENTO, RAIOS E ELEVAÇÃO */
+  --df-space-1: 0.25rem; /* 4px */
+  --df-space-2: 0.5rem; /* 8px */
+  --df-space-3: 0.75rem; /* 12px */
+  --df-space-4: 1rem; /* 16px */
+  --df-space-5: 1.25rem; /* 20px */
+  --df-space-6: 1.5rem; /* 24px */
+  --df-space-8: 2rem; /* 32px */
+  --df-space-10: 2.5rem; /* 40px */
+  --df-space-12: 3rem; /* 48px */
+  --df-space-16: 4rem; /* 64px */
+  --df-radius-sm: 6px;
+  --df-radius-md: 10px;
+  --df-radius-lg: 16px;
+  --df-radius-xl: 22px;
+  --df-radius-pill: 9999px;
+  --df-shadow-xs: 0 1px 2px rgba(15, 33, 71, 0.05);
+  --df-shadow-sm: 0 2px 8px rgba(15, 33, 71, 0.07);
+  --df-shadow-md: 0 8px 24px rgba(15, 33, 71, 0.1);
+  --df-shadow-lg: 0 18px 44px rgba(15, 33, 71, 0.14);
+
+  /* Foco acessível (WCAG 2.2 AA) */
+  --df-focus-ring: 0 0 0 3px rgba(44, 184, 232, 0.42);
+
+  /* 7. LAYOUT & ESTRUTURA */
+  --df-container-site: 1200px;
+  --df-container-app: 1440px;
+  --df-sidebar-width: 252px;
+  --df-topbar-height: 64px;
+
+  /* Transições */
+  --df-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --df-duration-fast: 150ms;
+  --df-duration-base: 220ms;
+}
+
+/* ==========================================================================
+   CLASSES UTILITÁRIAS BASE (REUTILIZÁVEIS EM SITE E GESTÃO)
+   ========================================================================== */
+
+.df-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.df-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--df-font-sans);
+  font-size: var(--df-text-sm);
+  font-weight: 600;
+  line-height: 1;
+  padding: 11px 18px;
+  border-radius: var(--df-radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background-color var(--df-duration-fast) var(--df-ease),
+    border-color var(--df-duration-fast) var(--df-ease),
+    box-shadow var(--df-duration-fast) var(--df-ease),
+    transform var(--df-duration-fast) var(--df-ease);
+}
+
+.df-btn:focus-visible {
+  outline: 2px solid var(--df-cyan-500);
+  outline-offset: 2px;
+  box-shadow: var(--df-focus-ring);
+}
+
+.df-btn--primary {
+  background-color: var(--df-blue-600);
+  color: #fff;
+}
+
+.df-btn--primary:hover {
+  background-color: var(--df-navy-800);
+}
+
+.df-btn--brand {
+  background-color: var(--df-navy-800);
+  color: #fff;
+}
+
+.df-btn--brand:hover {
+  background-color: var(--df-navy-900);
+}
+
+.df-btn--secondary {
+  background-color: var(--df-surface-card);
+  color: var(--df-navy-800);
+  border-color: var(--df-border-300);
+}
+
+.df-btn--secondary:hover {
+  background-color: var(--df-blue-50);
+  border-color: var(--df-navy-800);
+}
+
+.df-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--df-radius-pill);
+  font-family: var(--df-font-sans);
+  font-size: var(--df-text-xs);
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.df-badge--info {
+  background: var(--df-info-100);
+  color: var(--df-info-700);
+  border-color: var(--df-info-300);
+}
+
+.df-badge--success {
+  background: var(--df-success-100);
+  color: var(--df-success-700);
+  border-color: var(--df-success-300);
+}
+
+.df-badge--warning {
+  background: var(--df-warning-100);
+  color: var(--df-warning-700);
+  border-color: var(--df-warning-300);
+}
+
+.df-badge--danger {
+  background: var(--df-danger-100);
+  color: var(--df-danger-700);
+  border-color: var(--df-danger-300);
+}

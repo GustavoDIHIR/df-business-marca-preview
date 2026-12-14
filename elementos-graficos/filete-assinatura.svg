@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 8" width="1200" height="8" preserveAspectRatio="none" role="img" aria-labelledby="title-filete">
+  <title id="title-filete">DF Business — Filete Gradiente Institucional</title>
+  <defs>
+    <linearGradient id="df-filete-grad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F2147"/>
+      <stop offset="35%" stop-color="#1A3B7A"/>
+      <stop offset="70%" stop-color="#2CB8E8"/>
+      <stop offset="100%" stop-color="#52D6B3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="8" fill="url(#df-filete-grad)"/>
+</svg>

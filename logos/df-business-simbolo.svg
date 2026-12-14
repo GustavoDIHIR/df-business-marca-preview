@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-labelledby="title-simbolo">
+  <title id="title-simbolo">DF Business — Símbolo Isolado</title>
+  <defs>
+    <linearGradient id="df-grad-sym" x1="10" y1="69" x2="70" y2="11" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2CB8E8"/>
+      <stop offset="52%" stop-color="#3EC9CE"/>
+      <stop offset="100%" stop-color="#52D6B3"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#df-grad-sym)">
+    <rect x="10" y="53" width="16" height="16" rx="8"/>
+    <rect x="32" y="33" width="16" height="36" rx="8"/>
+    <rect x="54" y="11" width="16" height="58" rx="8"/>
+  </g>
+</svg>

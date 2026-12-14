@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-labelledby="title-pattern">
+  <title id="title-pattern">DF Business — Elemento Gráfico Marca d'Água (10%)</title>
+  <defs>
+    <linearGradient id="df-grad-wm" x1="0" y1="320" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A3B7A"/>
+      <stop offset="55%" stop-color="#2CB8E8"/>
+      <stop offset="100%" stop-color="#52D6B3"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#df-grad-wm)" opacity="0.10">
+    <rect x="40" y="220" width="44" height="44" rx="22"/>
+    <rect x="104" y="150" width="44" height="114" rx="22"/>
+    <rect x="168" y="76" width="44" height="188" rx="22"/>
+    <rect x="252" y="200" width="32" height="32" rx="16"/>
+    <rect x="300" y="148" width="32" height="84" rx="16"/>
+    <rect x="348" y="92" width="32" height="140" rx="16"/>
+    <rect x="424" y="210" width="44" height="44" rx="22"/>
+    <rect x="488" y="130" width="44" height="124" rx="22"/>
+    <rect x="552" y="42" width="44" height="212" rx="22"/>
+  </g>
+</svg>
