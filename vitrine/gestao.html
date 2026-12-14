@@ -15,10 +15,10 @@
       rel="stylesheet"
     />
     <link rel="icon" type="image/svg+xml" href="./assets/brand/logos/df-business-favicon.svg" />
-    <script type="module" crossorigin src="./assets/gestao-dTyVXIKA.js"></script>
+    <script type="module" crossorigin src="./assets/gestao-Drtysp32.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/tokens-D0x22FoM.js">
     <link rel="stylesheet" crossorigin href="./assets/tokens-Nc7HP7sA.css">
-    <link rel="stylesheet" crossorigin href="./assets/gestao-DZa0Zdyp.css">
+    <link rel="stylesheet" crossorigin href="./assets/gestao-CoPWDnGM.css">
   </head>
   <body>
     <!-- PORTÃO DE AUTENTICAÇÃO OBRIGATÓRIA -->
@@ -40,13 +40,13 @@
               <code>G0–G8</code>, checagem humana e controle financeiro por pedido.
             </p>
             <ul class="auth-highlights">
-              <li>Acesso exclusivo mediante autenticação com usuário e senha</li>
-              <li>Operação dedicada em empresa única (DF Business Ltda.)</li>
-              <li>Integração direta com o formulário de cotação de <code>dfbusiness.com.br</code></li>
+              <li>Login em duas etapas: e-mail <code>@dfbusiness.com.br</code>, senha e código 2FA (app autenticador)</li>
+              <li>Sessão fixa de 4 horas, proteção CSRF e autorização que nega por padrão</li>
+              <li>Trilha de auditoria imutável (<code>append-only</code>) para checagem e governança</li>
             </ul>
           </div>
           <div class="auth-brand-foot">
-            <span>Ambiente alvo: <strong>https://gestao.dfbusiness.com.br</strong></span>
+            <span>Padrão de segurança alinhado ao Transporte AIPF · <strong>gestao.dfbusiness.com.br</strong></span>
           </div>
         </div>
 
@@ -57,16 +57,17 @@
                 <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
                 <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
               </svg>
-              Acesso Restrito · Autenticação Obrigatória
+              Área Restrita · Autenticação em 2 Etapas (2FA)
             </div>
             <h2 id="titulo-login">Entrar no Gestão DF Business</h2>
-            <p class="auth-sub">
-              Informe suas credenciais corporativas para desbloquear a prévia funcional do sistema.
+            <p class="auth-sub" id="auth-step-sub">
+              Etapa 1 de 2 — Informe seu e-mail corporativo <code>@dfbusiness.com.br</code> e senha.
             </p>
 
+            <!-- ETAPA 1: E-MAIL + SENHA -->
             <form class="auth-form" id="login-form" novalidate>
               <div class="field">
-                <label for="login-user">Usuário / E-mail corporativo</label>
+                <label for="login-user">E-mail corporativo</label>
                 <input
                   id="login-user"
                   name="username"
@@ -102,23 +103,59 @@
               <div class="auth-error" id="login-error" role="alert" hidden></div>
 
               <button class="df-btn df-btn--primary auth-submit" type="submit">
-                Autenticar e acessar sistema
+                Continuar para verificação 2FA
+              </button>
+            </form>
+
+            <!-- ETAPA 2: CÓDIGO 2FA (TOTP 000-000) -->
+            <form class="auth-form" id="mfa-form" novalidate hidden>
+              <div class="mfa-notice">
+                <strong>Token de etapa ativo (validade: 5 minutos)</strong>
+                <span>Digite o código de 6 dígitos do app autenticador (formato 000-000) ou um código de recuperação.</span>
+              </div>
+
+              <div class="field">
+                <label for="mfa-code">Código do autenticador (TOTP)</label>
+                <input
+                  id="mfa-code"
+                  name="code"
+                  type="text"
+                  inputmode="numeric"
+                  autocomplete="one-time-code"
+                  required
+                  placeholder="123-456"
+                />
+              </div>
+
+              <label class="mfa-remember">
+                <input id="mfa-remember" type="checkbox" />
+                <span>Lembrar este navegador por 30 dias (marque apenas em aparelho próprio)</span>
+              </label>
+
+              <div class="auth-error" id="mfa-error" role="alert" hidden></div>
+
+              <button class="df-btn df-btn--primary auth-submit" type="submit">
+                Confirmar código e iniciar sessão (4h)
+              </button>
+              <button class="df-btn df-btn--secondary auth-submit" type="button" id="mfa-back-btn">
+                Voltar para e-mail e senha
               </button>
             </form>
 
             <div class="demo-creds">
               <div class="demo-creds-head">
-                <strong>Credenciais desta prévia (para avaliação)</strong>
+                <strong>Credenciais de avaliação desta prévia</strong>
                 <button class="btn-fill-demo" type="button" id="fill-demo-btn">
                   Preencher automático
                 </button>
               </div>
               <p>
-                Usuário: <code>diretoria@dfbusiness.com.br</code> · Senha: <code>DF@2026</code>
+                E-mail: <code>diretoria@dfbusiness.com.br</code> · Senha: <code>DF@2026</code> ·
+                2FA: <code>123-456</code>
               </p>
               <small>
-                Em produção, a autenticação rodará no servidor (FastAPI + Argon2/JWT + HTTPS +
-                perfis de acesso e trilha de auditoria).
+                Padrão Transporte AIPF: primeiro acesso exige troca da senha inicial, aceite dos
+                termos do perfil e ativação do TOTP. Sessão fixa de 4h sem renovação automática.
               </small>
             </div>
           </div>
@@ -160,6 +197,9 @@
           <button class="side-link" type="button" data-view="financeiro">
             <span>Financeiro &amp; DRE</span>
           </button>
+          <button class="side-link" type="button" data-view="auditoria">
+            <span>Trilha de Auditoria</span>
+          </button>
         </nav>
 
         <div class="sidebar-foot">
@@ -179,39 +219,46 @@
       <div class="workspace">
         <header class="topbar">
           <div>
-            <span class="topbar-crumb">gestao.dfbusiness.com.br · Sessão Autenticada</span>
-            <h1 class="topbar-title" id="topbar-title">Visão Geral &amp; Fluxo Operacional</h1>
+            <span class="topbar-crumb" id="topbar-session-meta">gestao.dfbusiness.com.br · Sessão fixa 4h · 2FA TOTP</span>
+            <h1 class="topbar-title" id="topbar-title">Painel Gerencial &amp; Fluxo Operacional</h1>
           </div>
           <div class="topbar-right">
-            <span class="df-badge df-badge--success">Sessão ativa · JWT/HTTPS</span>
+            <span class="df-badge df-badge--success">2FA Verificado · CSRF</span>
             <button class="df-btn df-btn--secondary topbar-mobile-exit" type="button" id="logout-btn-top">
               Sair
             </button>
           </div>
         </header>
 
-        <!-- MÓDULO 1: VISÃO GERAL -->
+        <!-- MÓDULO 1: PAINEL PRINCIPAL (PADRÃO TRANSPORTE AIPF COM FILTRO DE PERÍODO) -->
         <section class="view-panel" id="view-visao-geral">
+          <div class="period-bar" role="group" aria-label="Filtro de período do painel">
+            <span class="period-label">Período de análise:</span>
+            <button class="period-btn is-active" type="button" data-period="month">Este mês</button>
+            <button class="period-btn" type="button" data-period="3m">3 meses</button>
+            <button class="period-btn" type="button" data-period="12m">12 meses</button>
+          </div>
+
           <div class="kpi-grid">
             <article class="kpi-card">
-              <span>Novas da Vitrine / E-mail</span>
+              <span>Novas solicitações</span>
               <strong class="df-tabular" id="kpi-novas">04</strong>
-              <small>Aguardando triagem comercial</small>
+              <small id="kpi-novas-delta">+18% vs. período anterior</small>
             </article>
             <article class="kpi-card">
-              <span>Em Cotação Automática</span>
-              <strong class="df-tabular">11</strong>
-              <small>Histórico + distribuidores B2B</small>
+              <span>Em cotação ativa</span>
+              <strong class="df-tabular" id="kpi-cotacao">11</strong>
+              <small id="kpi-cotacao-delta">Histórico + distribuidores B2B</small>
             </article>
             <article class="kpi-card kpi-warn">
               <span>Fallback Manual (RFQ)</span>
-              <strong class="df-tabular">01</strong>
-              <small>Item técnico exige validação manual</small>
+              <strong class="df-tabular" id="kpi-fallback">01</strong>
+              <small>Exige validação técnica manual</small>
             </article>
             <article class="kpi-card kpi-good">
               <span>Margem Média Realizada</span>
-              <strong class="df-tabular">18,4%</strong>
-              <small>Previsto 17,9% (+0,5 pp)</small>
+              <strong class="df-tabular" id="kpi-margem">18,4%</strong>
+              <small id="kpi-margem-delta">Previsto 17,9% (+0,5 pp)</small>
             </article>
           </div>
 
@@ -610,6 +657,43 @@ Aguardamos retorno com validade mínima de 15 dias.</pre>
                     <td class="df-tabular"><span class="df-badge df-badge--info">17,7%</span></td>
                   </tr>
                 </tbody>
+              </table>
+            </div>
+            <p class="compliance-note">
+              Aviso contábil (padrão Transporte AIPF): indicadores consideram apenas lançamentos
+              confirmados no sistema; validar com a contabilidade responsável antes de fechamento
+              fiscal ou prestação de contas.
+            </p>
+          </article>
+        </section>
+
+        <!-- MÓDULO 7: TRILHA DE AUDITORIA APPEND-ONLY (PADRÃO TRANSPORTE AIPF) -->
+        <section class="view-panel" id="view-auditoria" hidden>
+          <article class="panel-box">
+            <div class="panel-head">
+              <div>
+                <h2>Trilha de Auditoria Imutável (append-only)</h2>
+                <p class="panel-sub">
+                  Seguindo o padrão <code>AUD-01 / AUD-02</code> do Transporte AIPF: o papel de
+                  execução (<code>runtime</code>) só insere e lê; alterações ou exclusões na trilha
+                  são bloqueadas no PostgreSQL por gatilho.
+                </p>
+              </div>
+              <span class="df-badge df-badge--info">Somente leitura · UTC</span>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Data / Hora (UTC)</th>
+                    <th>Autor</th>
+                    <th>Evento</th>
+                    <th>Registro</th>
+                    <th>Antes → Depois</th>
+                  </tr>
+                </thead>
+                <tbody id="audit-tbody"></tbody>
               </table>
             </div>
           </article>
