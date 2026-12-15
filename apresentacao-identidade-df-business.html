@@ -1403,11 +1403,11 @@
 
     .letterhead-grid {
       display: grid;
-      grid-template-columns: 0.95fr 1.05fr;
-      gap: 28px;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
       padding: 32px;
       background: linear-gradient(180deg, #edf3fa 0%, #e7eff8 100%);
-      align-items: center;
+      align-items: start;
     }
 
     .letterhead-frame {
@@ -1424,9 +1424,24 @@
       border-radius: 6px;
     }
 
+    .letterhead-cap {
+      display: block;
+      text-align: center;
+      font-family: var(--df-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--df-ink-500);
+      margin-top: 12px;
+    }
+
     .letterhead-notes {
-      display: flex;
-      flex-direction: column;
+      padding: 20px 32px 28px;
+      background: #fff;
+      border-top: 1px solid var(--df-border-100);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
       gap: 14px;
     }
 
@@ -1437,7 +1452,7 @@
       padding: 16px 18px;
     }
 
-    .note-item strong {
+    .note-item > strong {
       display: block;
       font-family: var(--df-font-display);
       font-size: 14px;
@@ -1946,7 +1961,8 @@
       .meaning-grid,
       .logo-gallery--4,
       .swatch-grid--4,
-      .bg-test-grid {
+      .bg-test-grid,
+      .letterhead-notes {
         grid-template-columns: repeat(2, 1fr);
       }
 
@@ -1976,7 +1992,8 @@
       .typo-grid,
       .bg-test-grid,
       .dont-grid,
-      .elem-grid {
+      .elem-grid,
+      .letterhead-notes {
         grid-template-columns: 1fr;
       }
 
@@ -2054,15 +2071,15 @@
         <div class="bb-cover__meta">
           <div>
             <strong>DF Business Ltda.</strong>
-            Soluções Empresariais
+            CNPJ 27.315.161/0001-20 · Soluções Empresariais
           </div>
           <div>
             <strong>Cachoeira Paulista, SP</strong>
-            (12) 99127-5001 · dfbusiness.com.br
+            Rua São Paulo, 155 · (12) 99127-5001
           </div>
           <div>
             <strong>Pacote Oficial</strong>
-            11 SVGs em Curvas · 11 PNGs · Papelaria
+            11 SVGs em Curvas · 11 PNGs · Documentos A4
           </div>
         </div>
       </div>
@@ -2741,10 +2758,10 @@
               <span class="typo-weight">Regular 400</span>
               <span class="typo-weight">Medium 500</span>
               <span class="typo-weight">SemiBold 600</span>
-              <span class="typo-weight">Office: Segoe UI / Arial</span>
+              <span class="typo-weight">Word / Propostas: Montserrat</span>
             </div>
           </div>
-          <div class="typo-card__abc">Textos corridos, tabelas de proposta comercial, contatos e números alinhados (<code>0917.2026 · R$ 38.000,00</code>).</div>
+          <div class="typo-card__abc">Textos corridos, tabelas de proposta comercial, contatos e números alinhados (<code>0917/2026 · R$ 9.836,50</code>). Nos modelos <code>.docx</code> preserva-se a fonte <strong>Montserrat</strong>.</div>
         </article>
       </div>
     </section>
@@ -2922,36 +2939,48 @@
         </div>
       </article>
 
-      <!-- 2. PAPEL TIMBRADO / PROPOSTA COMERCIAL A4 -->
+      <!-- 2. PADRÃO OFICIAL DE PROPOSTA COMERCIAL (CAPA + FOLHA INTERNA A4) -->
       <article class="app-showcase">
         <div class="app-showcase__head">
           <div>
-            <h3>Papel Timbrado &amp; Proposta Comercial (A4 — 210 × 297 mm)</h3>
-            <p>Cabeçalho institucional limpo, hierarquia executiva de tabela, faixa de valor total em Azul Royal e marca d'água discreta.</p>
+            <h3>Padrão Oficial de Documentos: Capa &amp; Folha Interna de Proposta Comercial (A4)</h3>
+            <p>Preserva integralmente a estrutura oficial da DF Business Ltda. — arco azul na capa, tabela de 6 colunas com imagem/marca/PN e rodapé institucional em 3 colunas.</p>
           </div>
-          <a class="dl-pill" href="pecas-referencia/papel-timbrado.svg" target="_blank" rel="noopener">Abrir Vetor A4 (SVG)</a>
+          <div class="logo-card__actions">
+            <a class="dl-pill" href="pecas-referencia/capa-proposta.svg" target="_blank" rel="noopener">Abrir Capa A4 (SVG)</a>
+            <a class="dl-pill" href="pecas-referencia/papel-timbrado.svg" target="_blank" rel="noopener">Abrir Folha Interna (SVG)</a>
+          </div>
         </div>
         <div class="letterhead-grid">
-          <div class="letterhead-frame">
-            <img src="pecas-referencia/papel-timbrado.svg" alt="Papel Timbrado e Proposta Comercial A4 DF Business">
+          <div>
+            <div class="letterhead-frame">
+              <img src="pecas-referencia/capa-proposta.svg" alt="Capa Oficial de Proposta Comercial A4 DF Business">
+            </div>
+            <span class="letterhead-cap">Página 01 · Capa Oficial (Arco Azul + Marca Soluções Empresariais)</span>
           </div>
-          <div class="letterhead-notes">
-            <div class="note-item">
-              <strong>Cabeçalho de Alta Clareza</strong>
-              <span>Filete gradiente de 7 pt, logotipo horizontal oficial à esquerda e identificação completa da DF Business Ltda. à direita.</span>
+          <div>
+            <div class="letterhead-frame">
+              <img src="pecas-referencia/papel-timbrado.svg" alt="Folha Interna de Proposta Comercial A4 DF Business">
             </div>
-            <div class="note-item">
-              <strong>Tabela Comercial Estruturada</strong>
-              <span>Cabeçalho em Azul Gelo com texto em Azul Royal DF, valores alinhados à direita e destaque de total em barra escura de alto contraste.</span>
-            </div>
-            <div class="note-item">
-              <strong>Assinatura e Marca d'Água</strong>
-              <span>Supergrafismo das 3 barras em 5,5% de opacidade no canto inferior direito e rodapé com telefone, e-mail e domínio oficial.</span>
-            </div>
-            <div class="note-item">
-              <strong>Pronto para Impressão e PDF</strong>
-              <span>Fundo branco econômico para impressão em escritório, preservando elegância e legibilidade em papel ou envio digital.</span>
-            </div>
+            <span class="letterhead-cap">Páginas Internas · Tabela de 6 Colunas + Assinatura e Rodapé 3 Colunas</span>
+          </div>
+        </div>
+        <div class="letterhead-notes">
+          <div class="note-item">
+            <strong>Capa Oficial Preservada</strong>
+            <span>Mantém o arco geométrico superior esquerdo em Azul DF, a marca centralizada atualizada para <em>Soluções Empresariais</em> e o rodapé completo.</span>
+          </div>
+          <div class="note-item">
+            <strong>Cabeçalho &amp; Numeração</strong>
+            <span>Logotipo empilhado à esquerda e numeração <code>Proposta Comercial Nº XXXX/2026</code> alinhada à direita nas folhas internas.</span>
+          </div>
+          <div class="note-item">
+            <strong>Tabela Padrão de 6 Colunas</strong>
+            <span><code>Item · Descrição (Imagem, Marca e Código/PN) · UN · Qtde · Valor Unit. · Valor Total</code>, cláusulas oficiais e assinatura <strong>Danilo Fernandes</strong>.</span>
+          </div>
+          <div class="note-item">
+            <strong>Rodapé Oficial em 3 Colunas</strong>
+            <span>Rua São Paulo, 155 (Cachoeira Paulista/SP) · CNPJ 27.315.161/0001-20, IE e IM · (12) 99127-5001, e-mails e www.dfbusiness.com.br.</span>
           </div>
         </div>
       </article>
@@ -3014,11 +3043,11 @@
         <div class="app-mat">
           <div class="email-client">
             <div class="email-client__bar">
-              <strong>De:</strong> Danilo Ferreira &lt;contato@dfbusiness.com.br&gt; &nbsp;·&nbsp; <strong>Assunto:</strong> Proposta Comercial — Soluções Empresariais
+              <strong>De:</strong> Danilo Fernandes &lt;danilo.fernandes@dfbusiness.com.br&gt; &nbsp;·&nbsp; <strong>Assunto:</strong> Proposta Comercial — Soluções Empresariais
             </div>
             <div class="email-client__body">
               <p class="email-client__msg">
-                Prezado(a), segue em anexo nossa proposta comercial detalhada. Permanecemos à disposição para alinhar qualquer especificação ou prazo.
+                Prezado(a), segue em anexo nossa Proposta Comercial detalhada conforme solicitação. Permanecemos à disposição para esclarecimentos.
               </p>
               <div class="sig-card">
                 <div class="sig-card__bar"></div>
@@ -3028,12 +3057,13 @@
                     <span>SOLUÇÕES EMPRESARIAIS</span>
                   </div>
                   <div class="sig-card__right">
-                    <div class="sig-card__name">Danilo Ferreira</div>
-                    <div class="sig-card__role">Diretoria · DF Business Ltda.</div>
+                    <div class="sig-card__name">Danilo Fernandes</div>
+                    <div class="sig-card__role">Diretor Executivo · DF Business Ltda.</div>
                     <div class="sig-card__meta">
                       <strong>Tel / WhatsApp:</strong> (12) 99127-5001<br>
-                      <strong>E-mail:</strong> contato@dfbusiness.com.br<br>
-                      <strong>Localização:</strong> Cachoeira Paulista, SP · <strong>dfbusiness.com.br</strong>
+                      <strong>E-mail:</strong> danilo.fernandes@dfbusiness.com.br · contato@dfbusiness.com.br<br>
+                      <strong>Endereço:</strong> Rua São Paulo, 155 · Jardim da Fonte · Cachoeira Paulista/SP<br>
+                      <strong>Site:</strong> www.dfbusiness.com.br
                     </div>
                   </div>
                 </div>
@@ -3054,8 +3084,8 @@
             <div class="badge-mock__body">
               <img class="badge-mock__logo" src="logos/df-business-horizontal.svg" alt="DF Business">
               <img class="badge-mock__avatar" src="logos/df-business-monograma.svg" alt="Monograma DF">
-              <div class="badge-mock__name">Danilo Ferreira</div>
-              <div class="badge-mock__role">Diretoria · Soluções Empresariais</div>
+              <div class="badge-mock__name">Danilo Fernandes</div>
+              <div class="badge-mock__role">Diretor Executivo · Soluções Empresariais</div>
             </div>
             <div class="badge-mock__foot">DF BUSINESS LTDA.</div>
           </div>
@@ -3093,7 +3123,7 @@
       <div class="bb-footer__brand">
         <img src="logos/df-business-horizontal-branca.svg" alt="DF Business">
         <div class="bb-footer__meta">
-          DF Business Ltda. · Soluções Empresariais · Cachoeira Paulista, SP · (12) 99127-5001 · contato@dfbusiness.com.br
+          DF Business Ltda. · CNPJ 27.315.161/0001-20 · Rua São Paulo, 155 · Jardim da Fonte · Cachoeira Paulista/SP · (12) 99127-5001
         </div>
       </div>
       <div class="bb-footer__meta">
