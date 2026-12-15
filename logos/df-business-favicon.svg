@@ -2,19 +2,19 @@
   <title id="title-favicon">DF Business — Favicon e Ícone de Aplicativo</title>
   <defs>
     <linearGradient id="df-grad-fav-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1A3B7A"/>
-      <stop offset="100%" stop-color="#0F2147"/>
+      <stop offset="0%" stop-color="#284B8D"/>
+      <stop offset="100%" stop-color="#0D1E40"/>
     </linearGradient>
-    <linearGradient id="df-grad-fav-bars" x1="14" y1="49.4" x2="50" y2="14.6" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2CB8E8"/>
-      <stop offset="52%" stop-color="#3EC9CE"/>
-      <stop offset="100%" stop-color="#52D6B3"/>
+    <linearGradient id="df-grad-fav-bars" x1="12.42" y1="47.95" x2="51.58" y2="16.05" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#42BCEE"/>
+      <stop offset="52%" stop-color="#69C6D9"/>
+      <stop offset="100%" stop-color="#8ACEB7"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#df-grad-fav-bg)"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#df-grad-fav-bg)"/>
   <g fill="url(#df-grad-fav-bars)">
-    <rect x="14" y="39.8" width="9.6" height="9.6" rx="4.8"/>
-    <rect x="27.2" y="27.8" width="9.6" height="21.6" rx="4.8"/>
-    <rect x="40.4" y="14.6" width="9.6" height="34.8" rx="4.8"/>
+    <rect x="12.42" y="36.95" width="11" height="11" rx="5.5"/>
+    <rect x="26.5" y="26.5" width="11" height="21.45" rx="5.5"/>
+    <rect x="40.58" y="16.05" width="11" height="31.9" rx="5.5"/>
   </g>
 </svg>

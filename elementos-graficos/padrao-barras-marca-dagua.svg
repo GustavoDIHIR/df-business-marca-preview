@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-labelledby="title-pattern">
-  <title id="title-pattern">DF Business — Elemento Gráfico Marca d'Água (10%)</title>
+  <title id="title-pattern">DF Business — Supergrafismo Marca d'Água (10%)</title>
   <defs>
     <linearGradient id="df-grad-wm" x1="0" y1="320" x2="600" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1A3B7A"/>
-      <stop offset="55%" stop-color="#2CB8E8"/>
-      <stop offset="100%" stop-color="#52D6B3"/>
+      <stop offset="0%" stop-color="#284B8D"/>
+      <stop offset="52%" stop-color="#42BCEE"/>
+      <stop offset="100%" stop-color="#8ACEB7"/>
     </linearGradient>
   </defs>
   <g fill="url(#df-grad-wm)" opacity="0.10">
-    <rect x="40" y="220" width="44" height="44" rx="22"/>
-    <rect x="104" y="150" width="44" height="114" rx="22"/>
-    <rect x="168" y="76" width="44" height="188" rx="22"/>
-    <rect x="252" y="200" width="32" height="32" rx="16"/>
-    <rect x="300" y="148" width="32" height="84" rx="16"/>
-    <rect x="348" y="92" width="32" height="140" rx="16"/>
-    <rect x="424" y="210" width="44" height="44" rx="22"/>
-    <rect x="488" y="130" width="44" height="124" rx="22"/>
-    <rect x="552" y="42" width="44" height="212" rx="22"/>
+    <rect x="40" y="214" width="56" height="56" rx="28"/>
+    <rect x="111.68" y="160.8" width="56" height="109.2" rx="28"/>
+    <rect x="183.36" y="107.6" width="56" height="162.4" rx="28"/>
+    <rect x="265" y="212" width="38" height="38" rx="19"/>
+    <rect x="313.64" y="175.9" width="38" height="74.1" rx="19"/>
+    <rect x="362.28" y="139.8" width="38" height="110.2" rx="19"/>
+    <rect x="418" y="232" width="48" height="48" rx="24"/>
+    <rect x="479.44" y="186.4" width="48" height="93.6" rx="24"/>
+    <rect x="540.88" y="140.8" width="48" height="139.2" rx="24"/>
   </g>
 </svg>

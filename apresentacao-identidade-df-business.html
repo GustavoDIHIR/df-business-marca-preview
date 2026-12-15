@@ -1,0 +1,3138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DF Business — Manual de Identidade Visual e Marca (v2.0)</title>
+  <meta name="description" content="Manual de Identidade Visual oficial da DF Business Ltda. — Soluções Empresariais. Logotipos em curvas vetoriais, paleta oficial, tipografia, malha construtiva e aplicações reais.">
+  <link rel="icon" type="image/svg+xml" href="logos/df-business-favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&family=Quicksand:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design-system/tokens.css">
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--df-font-sans);
+      background-color: var(--df-surface-canvas);
+      color: var(--df-ink-900);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* =====================================================================
+       TOPBAR EDITORIAL
+       ===================================================================== */
+    .bb-nav {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--df-border-200);
+    }
+
+    .bb-nav__inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .bb-nav__brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .bb-nav__brand img {
+      height: 30px;
+      width: auto;
+      display: block;
+    }
+
+    .bb-nav__ver {
+      font-family: var(--df-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--df-royal-700);
+      background: var(--df-blue-100);
+      border: 1px solid #cce0f5;
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .bb-nav__links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .bb-nav__links a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--df-ink-600);
+      text-decoration: none;
+      padding: 7px 11px;
+      border-radius: 8px;
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .bb-nav__links a:hover,
+    .bb-nav__links a:focus-visible {
+      background: var(--df-blue-50);
+      color: var(--df-royal-700);
+      outline: none;
+    }
+
+    .bb-nav__print {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--df-royal-700);
+      background: var(--df-royal-700);
+      color: #fff;
+      font-family: var(--df-font-sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 150ms ease, transform 150ms ease;
+    }
+
+    .bb-nav__print:hover {
+      background: var(--df-navy-800);
+      transform: translateY(-1px);
+    }
+
+    .bb-nav__print:focus-visible {
+      outline: 2px solid var(--df-cyan-500);
+      outline-offset: 2px;
+    }
+
+    /* =====================================================================
+       CAPA EDITORIAL (HERO ARQUITETÔNICO)
+       ===================================================================== */
+    .bb-cover {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #071228 0%, #0d1e40 42%, #173063 76%, #244583 100%);
+      color: #fff;
+      padding: 76px 24px 86px;
+    }
+
+    .bb-cover::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 44px 44px;
+      pointer-events: none;
+    }
+
+    .bb-cover::after {
+      content: "";
+      position: absolute;
+      right: -120px;
+      top: -120px;
+      width: 540px;
+      height: 540px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(66, 188, 238, 0.22) 0%, rgba(138, 206, 183, 0.08) 45%, transparent 72%);
+      pointer-events: none;
+    }
+
+    .bb-cover__bar {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 6px;
+      background: var(--df-grad-accent);
+    }
+
+    .bb-cover__wm {
+      position: absolute;
+      right: 2%;
+      bottom: -24px;
+      width: 440px;
+      opacity: 0.14;
+      pointer-events: none;
+    }
+
+    .bb-cover__grid {
+      position: relative;
+      z-index: 2;
+      max-width: 1220px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .bb-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--df-font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: #9de2d4;
+      background: rgba(66, 188, 238, 0.14);
+      border: 1px solid rgba(138, 206, 183, 0.3);
+      padding: 6px 13px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .bb-eyebrow__dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--df-grad-symbol);
+    }
+
+    .bb-cover h1 {
+      margin: 0 0 18px;
+      font-family: var(--df-font-display);
+      font-size: clamp(2.3rem, 4.4vw, 3.65rem);
+      font-weight: 800;
+      line-height: 1.07;
+      letter-spacing: -0.03em;
+      color: #fff;
+    }
+
+    .bb-cover h1 span {
+      display: block;
+      background: linear-gradient(90deg, #6dd3fa 0%, #8aceb7 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .bb-cover__lead {
+      margin: 0 0 28px;
+      font-size: 1.06rem;
+      color: #d6e4f7;
+      max-width: 58ch;
+      line-height: 1.65;
+    }
+
+    .bb-cover__pillars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .bb-pillar {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 13px;
+      font-weight: 600;
+      color: #f0f6ff;
+    }
+
+    .bb-pillar__bar {
+      width: 4px;
+      height: 14px;
+      border-radius: 99px;
+      background: var(--df-grad-symbol);
+    }
+
+    .bb-cover__meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 12.5px;
+      color: #b7cdea;
+    }
+
+    .bb-cover__meta strong {
+      display: block;
+      color: #fff;
+      font-size: 13.5px;
+      margin-bottom: 2px;
+    }
+
+    /* Palco Monumental da Marca na Capa */
+    .bb-monument {
+      position: relative;
+      border-radius: 24px;
+      padding: 36px 32px 28px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 28px 64px rgba(4, 11, 26, 0.42);
+      backdrop-filter: blur(10px);
+    }
+
+    .bb-monument__stage {
+      background: #fff;
+      border-radius: 16px;
+      padding: 40px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: inset 0 0 0 1px rgba(40, 75, 141, 0.08);
+    }
+
+    .bb-monument__stage::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(40, 75, 141, 0.08) 1px, transparent 1px);
+      background-size: 16px 16px;
+      opacity: 0.6;
+      pointer-events: none;
+    }
+
+    .bb-monument__stage img {
+      position: relative;
+      z-index: 1;
+      width: 240px;
+      max-width: 82%;
+      height: auto;
+    }
+
+    .bb-monument__specs {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+
+    .bb-monument__spec {
+      background: rgba(7, 18, 40, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 10px 12px;
+      text-align: center;
+    }
+
+    .bb-monument__spec span {
+      display: block;
+      font-size: 10.5px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #9ec0e6;
+    }
+
+    .bb-monument__spec code {
+      font-family: var(--df-font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    /* =====================================================================
+       ESTRUTURA DE SEÇÕES
+       ===================================================================== */
+    .bb-main {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 48px 24px 88px;
+    }
+
+    .bb-section {
+      background: #fff;
+      border: 1px solid var(--df-border-200);
+      border-radius: 24px;
+      padding: 44px;
+      margin-bottom: 34px;
+      box-shadow: var(--df-shadow-sm);
+    }
+
+    .bb-section--dark {
+      background: linear-gradient(145deg, #0b1936 0%, #132852 60%, #1d3a73 100%);
+      border-color: rgba(255, 255, 255, 0.12);
+      color: #fff;
+    }
+
+    .bb-sec-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 32px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--df-border-100);
+      flex-wrap: wrap;
+    }
+
+    .bb-section--dark .bb-sec-head {
+      border-bottom-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .bb-sec-num {
+      font-family: var(--df-font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--df-teal-700);
+      margin-bottom: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .bb-section--dark .bb-sec-num {
+      color: #8aceb7;
+    }
+
+    .bb-sec-head h2 {
+      margin: 0;
+      font-family: var(--df-font-display);
+      font-size: clamp(1.5rem, 2.5vw, 2.05rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--df-navy-900);
+      line-height: 1.18;
+    }
+
+    .bb-section--dark .bb-sec-head h2 {
+      color: #fff;
+    }
+
+    .bb-sec-desc {
+      margin: 0;
+      max-width: 52ch;
+      font-size: 0.96rem;
+      color: var(--df-ink-600);
+    }
+
+    .bb-section--dark .bb-sec-desc {
+      color: #c8daf0;
+    }
+
+    .bb-subhead {
+      margin: 34px 0 16px;
+      font-family: var(--df-font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--df-royal-700);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .bb-subhead::before {
+      content: "";
+      width: 18px;
+      height: 4px;
+      border-radius: 99px;
+      background: var(--df-grad-symbol);
+    }
+
+    /* =====================================================================
+       SEÇÃO 01 — EVOLUÇÃO FIEL (ORIGINAL x REMASTERIZADO v2.0)
+       ===================================================================== */
+    .evo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .evo-card {
+      border-radius: 18px;
+      border: 1px solid var(--df-border-200);
+      overflow: hidden;
+      background: var(--df-surface-canvas);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .evo-card--new {
+      border-color: #b7d4ee;
+      box-shadow: 0 14px 36px rgba(40, 75, 141, 0.1);
+      background: #fff;
+    }
+
+    .evo-card__top {
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--df-border-100);
+      background: #fff;
+    }
+
+    .evo-card--new .evo-card__top {
+      background: linear-gradient(90deg, #f3f8fe 0%, #eaf8f5 100%);
+    }
+
+    .evo-tag {
+      font-family: var(--df-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--df-surface-muted);
+      color: var(--df-ink-600);
+    }
+
+    .evo-tag--new {
+      background: var(--df-royal-700);
+      color: #fff;
+    }
+
+    .evo-stage {
+      min-height: 220px;
+      padding: 32px 24px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      flex-wrap: wrap;
+    }
+
+    .evo-stage__orig {
+      max-height: 118px;
+      width: auto;
+    }
+
+    .evo-stage__fav {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      border: 1px solid var(--df-border-200);
+      padding: 6px;
+      background: #f8fafd;
+      object-fit: contain;
+    }
+
+    .evo-stage__new {
+      height: 136px;
+      width: auto;
+    }
+
+    .evo-stage__icons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .evo-stage__icons img {
+      width: 58px;
+      height: 58px;
+    }
+
+    .evo-card__foot {
+      padding: 18px 22px;
+      border-top: 1px solid var(--df-border-100);
+      background: var(--df-surface-canvas);
+      font-size: 13.5px;
+      color: var(--df-ink-600);
+      flex: 1;
+    }
+
+    .evo-card__foot ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 6px;
+    }
+
+    .meaning-grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .meaning-card {
+      padding: 20px;
+      border-radius: 16px;
+      border: 1px solid var(--df-border-200);
+      background: var(--df-surface-canvas);
+    }
+
+    .meaning-card__icon {
+      display: flex;
+      align-items: flex-end;
+      gap: 5px;
+      height: 34px;
+      margin-bottom: 14px;
+    }
+
+    .m-bar {
+      width: 10px;
+      border-radius: 99px;
+      background: var(--df-border-300);
+    }
+
+    .m-bar--1 {
+      height: 10px;
+    }
+
+    .m-bar--2 {
+      height: 20px;
+    }
+
+    .m-bar--3 {
+      height: 30px;
+    }
+
+    .m-bar--cyan {
+      background: var(--df-cyan-500);
+    }
+
+    .m-bar--aqua {
+      background: var(--df-aqua-400);
+    }
+
+    .m-bar--mint {
+      background: var(--df-mint-400);
+    }
+
+    .meaning-card__df {
+      font-family: var(--df-font-brand-df);
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--df-royal-700);
+      margin-bottom: 14px;
+    }
+
+    .meaning-card h3 {
+      margin: 0 0 6px;
+      font-family: var(--df-font-display);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--df-navy-900);
+    }
+
+    .meaning-card p {
+      margin: 0;
+      font-size: 13px;
+      color: var(--df-ink-600);
+      line-height: 1.5;
+    }
+
+    /* =====================================================================
+       SEÇÃO 02 — MALHA CONSTRUTIVA & REDUÇÃO MÍNIMA
+       ===================================================================== */
+    .grid-spec-layout {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .blueprint-box {
+      border-radius: 18px;
+      background: #0b1a38;
+      border: 1px solid #1e3a6e;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #d6e4f7;
+    }
+
+    .blueprint-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .blueprint-legend {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-family: var(--df-font-mono);
+      font-size: 11.5px;
+      color: #a9c7ea;
+    }
+
+    .blueprint-legend span strong {
+      color: #8aceb7;
+    }
+
+    .spec-side {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .spec-panel {
+      background: var(--df-surface-canvas);
+      border: 1px solid var(--df-border-200);
+      border-radius: 16px;
+      padding: 20px 22px;
+    }
+
+    .spec-panel h3 {
+      margin: 0 0 12px;
+      font-family: var(--df-font-display);
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--df-navy-900);
+    }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+
+    .spec-table th,
+    .spec-table td {
+      text-align: left;
+      padding: 8px 6px;
+      border-bottom: 1px solid var(--df-border-200);
+    }
+
+    .spec-table th {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--df-ink-500);
+    }
+
+    .spec-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .spec-table td:last-child,
+    .spec-table td:nth-child(2) {
+      font-family: var(--df-font-mono);
+      font-weight: 600;
+      color: var(--df-royal-700);
+    }
+
+    /* =====================================================================
+       SEÇÃO 03 — GALERIA DE 11 VERSÕES DA MARCA
+       ===================================================================== */
+    .logo-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .logo-gallery--3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .logo-gallery--4 {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .logo-card {
+      border: 1px solid var(--df-border-200);
+      border-radius: 18px;
+      overflow: hidden;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      transition: box-shadow 180ms ease, transform 180ms ease;
+    }
+
+    .logo-card:hover {
+      box-shadow: var(--df-shadow-md);
+      transform: translateY(-2px);
+    }
+
+    .logo-stage {
+      min-height: 170px;
+      padding: 28px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .logo-stage--light {
+      background: #fff;
+      background-image: radial-gradient(rgba(40, 75, 141, 0.06) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+
+    .logo-stage--soft {
+      background: var(--df-surface-canvas);
+    }
+
+    .logo-stage--dark {
+      background: linear-gradient(135deg, #0b1936 0%, #173063 100%);
+    }
+
+    .logo-stage--royal {
+      background: var(--df-royal-700);
+    }
+
+    .logo-stage img {
+      max-height: 112px;
+      max-width: 86%;
+      width: auto;
+      display: block;
+    }
+
+    .logo-stage--horiz img {
+      max-height: 54px;
+      max-width: 88%;
+    }
+
+    .logo-stage--icon img {
+      max-height: 82px;
+    }
+
+    .logo-card__info {
+      padding: 15px 18px;
+      border-top: 1px solid var(--df-border-100);
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .logo-card__title {
+      font-family: var(--df-font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--df-navy-900);
+      margin: 0;
+    }
+
+    .logo-card__use {
+      font-size: 12.5px;
+      color: var(--df-ink-600);
+      margin: 0;
+    }
+
+    .logo-card__actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .dl-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--df-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--df-royal-700);
+      background: var(--df-blue-50);
+      border: 1px solid #cddff4;
+      padding: 4px 10px;
+      border-radius: 7px;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+
+    .dl-pill:hover {
+      background: var(--df-royal-700);
+      color: #fff;
+      border-color: var(--df-royal-700);
+    }
+
+    /* =====================================================================
+       SEÇÃO 04 — PALETA CROMÁTICA INTERATIVA
+       ===================================================================== */
+    .ratio-bar {
+      display: grid;
+      grid-template-columns: 60fr 30fr 10fr;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--df-border-200);
+      margin-bottom: 26px;
+      min-height: 52px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .ratio-bar__seg {
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ratio-bar__60 {
+      background: #f8fafd;
+      color: var(--df-ink-700);
+    }
+
+    .ratio-bar__30 {
+      background: var(--df-royal-700);
+      color: #fff;
+    }
+
+    .ratio-bar__10 {
+      background: var(--df-grad-symbol);
+      color: var(--df-navy-900);
+    }
+
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .swatch-grid--4 {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .swatch {
+      border: 1px solid var(--df-border-200);
+      border-radius: 16px;
+      overflow: hidden;
+      background: #fff;
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      font-family: inherit;
+      transition: transform 150ms ease, box-shadow 150ms ease;
+    }
+
+    .swatch:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--df-shadow-md);
+    }
+
+    .swatch:focus-visible {
+      outline: 2px solid var(--df-cyan-500);
+      outline-offset: 2px;
+    }
+
+    .swatch__chip {
+      height: 102px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      position: relative;
+      width: 100%;
+    }
+
+    .swatch__chip--border {
+      border-bottom: 1px solid var(--df-border-200);
+    }
+
+    .sw-royal { background: #284b8d; }
+    .sw-deep { background: #173063; }
+    .sw-night { background: #0d1e40; }
+    .sw-cyan { background: #42bcee; }
+    .sw-aqua { background: #69c6d9; }
+    .sw-mint { background: #8aceb7; }
+    .sw-teal { background: #0b7275; }
+    .sw-ink { background: #141d2e; }
+    .sw-slate { background: #475569; }
+    .sw-snow { background: #f5f8fc; }
+
+    .swatch__body,
+    .swatch__name,
+    .swatch__codes,
+    .swatch__role {
+      display: block;
+    }
+
+    .typo-note {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--df-ink-600);
+    }
+
+    .bg-test--white { background: #fff; }
+    .bg-test--ice { background: #e8f3fc; }
+    .bg-test--night { background: #0d1e40; border-color: #0d1e40; }
+    .bg-test--royal { background: #284b8d; border-color: #284b8d; }
+
+    .bg-cap--ice { background: #e8f3fc; color: #284b8d; }
+    .bg-cap--white { background: #fff; color: #284b8d; }
+    .bg-cap--dark { background: rgba(255, 255, 255, 0.16); color: #fff; }
+
+    .elem-stage--stack {
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .elem-wm-img {
+      max-height: 145px;
+    }
+
+    .elem-filete-img {
+      width: 100%;
+      height: 10px;
+      border-radius: 99px;
+    }
+
+    .elem-logo-img {
+      height: 44px;
+    }
+
+    .kit-card__caption {
+      font-size: 12px;
+      color: var(--df-ink-600);
+    }
+
+    .swatch__hex {
+      font-family: var(--df-font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(6px);
+      color: #fff;
+    }
+
+    .swatch__hex--dark {
+      background: rgba(13, 30, 64, 0.1);
+      color: var(--df-navy-900);
+    }
+
+    .swatch__wcag {
+      font-family: var(--df-font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(7, 18, 40, 0.42);
+      color: #fff;
+    }
+
+    .swatch__wcag--light {
+      background: rgba(255, 255, 255, 0.85);
+      color: var(--df-navy-900);
+    }
+
+    .swatch__body {
+      padding: 14px 16px;
+    }
+
+    .swatch__name {
+      font-family: var(--df-font-display);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--df-navy-900);
+      margin-bottom: 4px;
+    }
+
+    .swatch__codes {
+      font-family: var(--df-font-mono);
+      font-size: 11px;
+      color: var(--df-ink-500);
+      line-height: 1.55;
+      margin-bottom: 6px;
+    }
+
+    .swatch__role {
+      font-size: 12px;
+      color: var(--df-ink-600);
+    }
+
+    .grad-showcase {
+      margin-top: 22px;
+      border-radius: 16px;
+      padding: 24px 28px;
+      background: var(--df-grad-symbol);
+      color: var(--df-navy-900);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .grad-showcase h3 {
+      margin: 0 0 4px;
+      font-family: var(--df-font-display);
+      font-size: 16px;
+      font-weight: 800;
+    }
+
+    .grad-showcase code {
+      font-family: var(--df-font-mono);
+      font-size: 12px;
+      background: rgba(255, 255, 255, 0.72);
+      padding: 6px 12px;
+      border-radius: 8px;
+      color: var(--df-navy-900);
+    }
+
+    /* =====================================================================
+       SEÇÃO 05 — TIPOGRAFIA
+       ===================================================================== */
+    .typo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .typo-card {
+      border: 1px solid var(--df-border-200);
+      border-radius: 18px;
+      padding: 26px;
+      background: var(--df-surface-canvas);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .typo-card--brand {
+      background: linear-gradient(145deg, #f3f8fe 0%, #eef9f6 100%);
+      border-color: #c8ddf2;
+    }
+
+    .typo-card__role {
+      font-family: var(--df-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--df-teal-700);
+    }
+
+    .typo-card__sample {
+      font-size: 46px;
+      line-height: 1.05;
+      color: var(--df-royal-700);
+      margin: 6px 0;
+    }
+
+    .typo-sample--fredoka {
+      font-family: var(--df-font-brand-df);
+      font-weight: 700;
+    }
+
+    .typo-sample--quicksand {
+      font-family: var(--df-font-brand-business);
+      font-weight: 700;
+    }
+
+    .typo-sample--jakarta {
+      font-family: var(--df-font-display);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+    }
+
+    .typo-sample--inter {
+      font-family: var(--df-font-sans);
+      font-weight: 600;
+    }
+
+    .typo-card__abc {
+      font-size: 13.5px;
+      color: var(--df-ink-600);
+      word-break: break-word;
+      padding-top: 12px;
+      border-top: 1px solid var(--df-border-200);
+    }
+
+    .typo-weights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .typo-weight {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--df-navy-900);
+      background: #fff;
+      border: 1px solid var(--df-border-200);
+      padding: 4px 10px;
+      border-radius: 7px;
+    }
+
+    /* =====================================================================
+       SEÇÃO 06 — FUNDOS APROVADOS E RESTRIÇÕES VISUAIS (DON'TS REAIS)
+       ===================================================================== */
+    .bg-test-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 30px;
+    }
+
+    .bg-test {
+      border-radius: 16px;
+      padding: 28px 18px 18px;
+      border: 1px solid var(--df-border-200);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      min-height: 158px;
+    }
+
+    .bg-test img {
+      max-height: 76px;
+      width: auto;
+    }
+
+    .bg-test__cap {
+      font-family: var(--df-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .dont-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .dont-card {
+      border: 1px solid #f2cbd0;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .dont-stage {
+      height: 128px;
+      background: #fdf6f7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .dont-stage--dark {
+      background: #0d1e40;
+    }
+
+    .dont-stage img {
+      height: 68px;
+      width: auto;
+    }
+
+    .dont-bad--stretch {
+      transform: scaleX(1.55) scaleY(0.72);
+    }
+
+    .dont-bad--tilt {
+      transform: rotate(-16deg);
+    }
+
+    .dont-bad--shadow {
+      filter: drop-shadow(8px 8px 3px rgba(0, 0, 0, 0.72));
+    }
+
+    .dont-bad--recolor {
+      filter: hue-rotate(155deg) saturate(1.7);
+    }
+
+    .dont-bad--cramp {
+      border: 2px solid #c42b3b;
+      padding: 2px;
+      background: #fff;
+    }
+
+    .dont-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #c42b3b;
+      color: #fff;
+      font-weight: 800;
+      font-size: 14px;
+      display: grid;
+      place-items: center;
+    }
+
+    .dont-card__txt {
+      padding: 13px 16px;
+      font-size: 12.5px;
+      color: var(--df-ink-700);
+      border-top: 1px solid #f7dde0;
+    }
+
+    .dont-card__txt strong {
+      display: block;
+      color: #9e1f2d;
+      margin-bottom: 2px;
+    }
+
+    /* =====================================================================
+       SEÇÃO 07 — ELEMENTOS GRÁFICOS
+       ===================================================================== */
+    .elem-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .elem-card {
+      border: 1px solid var(--df-border-200);
+      border-radius: 18px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .elem-stage {
+      height: 184px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 22px;
+    }
+
+    .elem-stage--light {
+      background: var(--df-surface-canvas);
+    }
+
+    .elem-stage--dark {
+      background: linear-gradient(135deg, #0d1e40 0%, #284b8d 100%);
+    }
+
+    .elem-card__foot {
+      padding: 16px 20px;
+      border-top: 1px solid var(--df-border-100);
+      font-size: 13px;
+      color: var(--df-ink-600);
+    }
+
+    .elem-card__foot strong {
+      display: block;
+      color: var(--df-navy-900);
+      margin-bottom: 4px;
+    }
+
+    /* =====================================================================
+       SEÇÃO 08 — GALERIA DE APLICAÇÕES REAIS (ESTÚDIO)
+       ===================================================================== */
+    .app-showcase {
+      border: 1px solid var(--df-border-200);
+      border-radius: 20px;
+      overflow: hidden;
+      background: #fff;
+      margin-bottom: 26px;
+    }
+
+    .app-showcase__head {
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--df-border-100);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .app-showcase__head h3 {
+      margin: 0;
+      font-family: var(--df-font-display);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--df-navy-900);
+    }
+
+    .app-showcase__head p {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--df-ink-600);
+    }
+
+    .app-mat {
+      padding: 34px 28px;
+      background: linear-gradient(180deg, #edf3fa 0%, #e4edf7 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .app-mat--dark {
+      background: linear-gradient(135deg, #0b1936 0%, #173063 100%);
+    }
+
+    .app-mat img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .letterhead-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+      padding: 32px;
+      background: linear-gradient(180deg, #edf3fa 0%, #e7eff8 100%);
+      align-items: center;
+    }
+
+    .letterhead-frame {
+      background: #fff;
+      border-radius: 12px;
+      padding: 8px;
+      box-shadow: 0 22px 48px rgba(13, 30, 64, 0.18);
+      border: 1px solid rgba(40, 75, 141, 0.12);
+    }
+
+    .letterhead-frame img {
+      display: block;
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    .letterhead-notes {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .note-item {
+      background: #fff;
+      border: 1px solid var(--df-border-200);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+
+    .note-item strong {
+      display: block;
+      font-family: var(--df-font-display);
+      font-size: 14px;
+      color: var(--df-navy-900);
+      margin-bottom: 4px;
+    }
+
+    .note-item span {
+      font-size: 13px;
+      color: var(--df-ink-600);
+    }
+
+    /* Social + Browser Tab Mockup */
+    .digital-kit {
+      padding: 28px;
+      background: var(--df-surface-canvas);
+      display: grid;
+      gap: 22px;
+    }
+
+    .social-banner-wrap {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(13, 30, 64, 0.15);
+    }
+
+    .social-banner-wrap img {
+      width: 100%;
+      display: block;
+    }
+
+    .social-sub-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .avatar-strip {
+      background: #fff;
+      border: 1px solid var(--df-border-200);
+      border-radius: 16px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .avatar-sample {
+      text-align: center;
+    }
+
+    .avatar-sample img {
+      width: 74px;
+      height: 74px;
+      display: block;
+      margin: 0 auto 8px;
+      box-shadow: 0 8px 20px rgba(13, 30, 64, 0.14);
+    }
+
+    .avatar-sample--circle img {
+      border-radius: 50%;
+    }
+
+    .avatar-sample--squircle img {
+      border-radius: 18px;
+    }
+
+    .avatar-sample span {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--df-ink-600);
+    }
+
+    .browser-mock {
+      background: #fff;
+      border: 1px solid var(--df-border-200);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .browser-chrome {
+      background: #e9eff7;
+      padding: 10px 14px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .browser-dots {
+      display: flex;
+      gap: 6px;
+      padding-bottom: 10px;
+    }
+
+    .browser-dots i {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #c5d3e6;
+      display: block;
+    }
+
+    .browser-tab {
+      background: #fff;
+      border-radius: 10px 10px 0 0;
+      padding: 8px 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--df-navy-900);
+    }
+
+    .browser-tab img {
+      width: 16px;
+      height: 16px;
+    }
+
+    .browser-url {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--df-border-100);
+      font-family: var(--df-font-mono);
+      font-size: 12px;
+      color: var(--df-ink-500);
+    }
+
+    .browser-body {
+      padding: 16px;
+      font-size: 12.5px;
+      color: var(--df-ink-600);
+    }
+
+    /* Email Client Mockup */
+    .email-client {
+      max-width: 680px;
+      width: 100%;
+      background: #fff;
+      border: 1px solid var(--df-border-200);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--df-shadow-md);
+    }
+
+    .email-client__bar {
+      background: #f3f7fc;
+      padding: 12px 18px;
+      border-bottom: 1px solid var(--df-border-200);
+      font-size: 12px;
+      color: var(--df-ink-600);
+    }
+
+    .email-client__body {
+      padding: 24px;
+    }
+
+    .email-client__msg {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      color: var(--df-ink-700);
+    }
+
+    .sig-card {
+      border: 1px solid var(--df-border-200);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+    }
+
+    .sig-card__bar {
+      height: 5px;
+      background: var(--df-grad-accent);
+    }
+
+    .sig-card__grid {
+      display: grid;
+      grid-template-columns: 164px 1fr;
+      align-items: center;
+    }
+
+    .sig-card__left {
+      padding: 18px 16px;
+      text-align: center;
+      border-right: 1px solid var(--df-border-100);
+    }
+
+    .sig-card__left img {
+      width: 122px;
+      margin: 0 auto 6px;
+      display: block;
+    }
+
+    .sig-card__left span {
+      display: block;
+      font-size: 8.5px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--df-ink-500);
+    }
+
+    .sig-card__right {
+      padding: 18px 20px;
+    }
+
+    .sig-card__name {
+      font-family: var(--df-font-display);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--df-navy-900);
+    }
+
+    .sig-card__role {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--df-teal-700);
+      margin: 2px 0 10px;
+    }
+
+    .sig-card__meta {
+      font-size: 12px;
+      color: var(--df-ink-600);
+      line-height: 1.65;
+    }
+
+    .sig-card__meta strong {
+      color: var(--df-royal-700);
+    }
+
+    /* Kit Institucional 3 Mockups (Crachá + Slide 16:9 + Pasta Executiva) */
+    .studio-kit {
+      display: grid;
+      grid-template-columns: 0.72fr 1.28fr 0.9fr;
+      gap: 20px;
+    }
+
+    .kit-card {
+      border: 1px solid var(--df-border-200);
+      border-radius: 18px;
+      padding: 22px;
+      background: linear-gradient(180deg, #eff4fb 0%, #e5eef8 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .kit-card__label {
+      font-family: var(--df-font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--df-ink-500);
+    }
+
+    /* Crachá Corporativo */
+    .badge-mock {
+      width: 196px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 18px 36px rgba(13, 30, 64, 0.16);
+      border: 1px solid var(--df-border-200);
+      text-align: center;
+    }
+
+    .badge-mock__slot {
+      width: 44px;
+      height: 7px;
+      border-radius: 99px;
+      background: #dce5f2;
+      margin: 12px auto 8px;
+    }
+
+    .badge-mock__top {
+      height: 5px;
+      background: var(--df-grad-accent);
+    }
+
+    .badge-mock__body {
+      padding: 16px 14px 18px;
+    }
+
+    .badge-mock__logo {
+      height: 22px;
+      margin: 0 auto 14px;
+      display: block;
+    }
+
+    .badge-mock__avatar {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 12px;
+      display: block;
+    }
+
+    .badge-mock__name {
+      font-family: var(--df-font-display);
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--df-navy-900);
+    }
+
+    .badge-mock__role {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--df-teal-700);
+      margin-top: 2px;
+    }
+
+    .badge-mock__foot {
+      background: var(--df-navy-900);
+      color: #cfe2fa;
+      font-family: var(--df-font-mono);
+      font-size: 9.5px;
+      letter-spacing: 0.1em;
+      padding: 8px;
+    }
+
+    /* Slide 16:9 */
+    .slide-mock {
+      aspect-ratio: 16 / 9;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #081329 0%, #173063 58%, #284b8d 100%);
+      padding: 24px 26px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #fff;
+      box-shadow: 0 20px 42px rgba(13, 30, 64, 0.24);
+    }
+
+    .slide-mock::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 5px;
+      background: var(--df-grad-accent);
+    }
+
+    .slide-mock__wm {
+      position: absolute;
+      right: -18px;
+      bottom: -8px;
+      width: 170px;
+      opacity: 0.16;
+      pointer-events: none;
+    }
+
+    .slide-mock__logo {
+      height: 26px;
+      width: auto;
+      align-self: flex-start;
+      position: relative;
+      z-index: 2;
+    }
+
+    .slide-mock__copy {
+      position: relative;
+      z-index: 2;
+    }
+
+    .slide-mock__copy span {
+      display: inline-block;
+      font-family: var(--df-font-mono);
+      font-size: 9.5px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #8aceb7;
+      margin-bottom: 6px;
+    }
+
+    .slide-mock__copy h4 {
+      margin: 0 0 6px;
+      font-family: var(--df-font-display);
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .slide-mock__copy p {
+      margin: 0;
+      font-size: 11.5px;
+      color: #c8dcf5;
+    }
+
+    /* Pasta Executiva / Caderno */
+    .folder-mock {
+      width: 210px;
+      height: 260px;
+      margin: 0 auto;
+      border-radius: 8px 18px 18px 8px;
+      background: linear-gradient(155deg, #0c1d3e 0%, #183268 70%, #244684 100%);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 26px;
+      box-shadow: -8px 16px 34px rgba(13, 30, 64, 0.28);
+    }
+
+    .folder-mock::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 12px;
+      background: linear-gradient(180deg, #42bcee 0%, #69c6d9 52%, #8aceb7 100%);
+    }
+
+    .folder-mock img {
+      width: 124px;
+      height: auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .folder-mock span {
+      margin-top: 16px;
+      font-family: var(--df-font-mono);
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      color: #b7d2f2;
+      text-transform: uppercase;
+    }
+
+    /* =====================================================================
+       RODAPÉ E TOAST DE CÓPIA
+       ===================================================================== */
+    .bb-footer {
+      background: var(--df-navy-900);
+      color: #c8daf0;
+      padding: 40px 24px;
+      border-top: 5px solid transparent;
+      border-image: var(--df-grad-accent) 1;
+    }
+
+    .bb-footer__inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .bb-footer__brand img {
+      height: 30px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .bb-footer__meta {
+      font-size: 13px;
+      color: #a8c2e3;
+    }
+
+    .bb-toast {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 90;
+      background: var(--df-navy-900);
+      color: #fff;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 14px 36px rgba(7, 18, 40, 0.35);
+      border: 1px solid rgba(138, 206, 183, 0.35);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+
+    .bb-toast.is-open {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =====================================================================
+       RESPONSIVO & IMPRESSÃO PDF
+       ===================================================================== */
+    @media (max-width: 1024px) {
+      .bb-cover__grid,
+      .evo-grid,
+      .grid-spec-layout,
+      .letterhead-grid,
+      .studio-kit,
+      .social-sub-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .meaning-grid,
+      .logo-gallery--4,
+      .swatch-grid--4,
+      .bg-test-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .swatch-grid,
+      .logo-gallery--3,
+      .dont-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .bb-section {
+        padding: 26px 18px;
+        border-radius: 18px;
+      }
+
+      .bb-nav__links {
+        display: none;
+      }
+
+      .meaning-grid,
+      .logo-gallery,
+      .logo-gallery--3,
+      .logo-gallery--4,
+      .swatch-grid,
+      .swatch-grid--4,
+      .typo-grid,
+      .bg-test-grid,
+      .dont-grid,
+      .elem-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .sig-card__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .sig-card__left {
+        border-right: 0;
+        border-bottom: 1px solid var(--df-border-100);
+      }
+    }
+
+    @media print {
+      .bb-nav,
+      .bb-toast {
+        display: none;
+      }
+
+      body {
+        background: #fff;
+      }
+
+      .bb-section {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVEGAÇÃO SUPERIOR -->
+  <header class="bb-nav">
+    <div class="bb-nav__inner">
+      <a class="bb-nav__brand" href="#topo" aria-label="DF Business — Topo do Manual">
+        <img src="logos/df-business-horizontal.svg" alt="DF Business">
+        <span class="bb-nav__ver">Marca v2.0</span>
+      </a>
+      <nav class="bb-nav__links" aria-label="Navegação do Manual de Marca">
+        <a href="#evolucao">Evolução</a>
+        <a href="#construcao">Construção</a>
+        <a href="#versoes">Versões</a>
+        <a href="#cores">Cores</a>
+        <a href="#tipografia">Tipografia</a>
+        <a href="#regras">Regras</a>
+        <a href="#aplicacoes">Aplicações</a>
+      </nav>
+      <button type="button" class="bb-nav__print" onclick="window.print()">Salvar / Imprimir PDF</button>
+    </div>
+  </header>
+
+  <!-- CAPA EDITORIAL -->
+  <section id="topo" class="bb-cover">
+    <img class="bb-cover__wm" src="elementos-graficos/padrao-barras-marca-dagua.svg" alt="" aria-hidden="true">
+    <div class="bb-cover__grid">
+      <div>
+        <div class="bb-eyebrow">
+          <span class="bb-eyebrow__dot" aria-hidden="true"></span>
+          Manual de Identidade Visual · Versão 2.0
+        </div>
+        <h1>
+          Identidade de Marca
+          <span>DF Business</span>
+        </h1>
+        <p class="bb-cover__lead">
+          Remasterização vetorial fiel à essência da marca <strong>DF Business</strong>. Preserva o Azul Royal original,
+          a tipografia arredondada e as três barras ascendentes em degradê, agora construídos em malha matemática de alta precisão
+          e desdobrados em peças corporativas para <strong>Soluções Empresariais</strong>.
+        </p>
+        <div class="bb-cover__pillars">
+          <span class="bb-pillar"><span class="bb-pillar__bar" aria-hidden="true"></span>Inovação</span>
+          <span class="bb-pillar"><span class="bb-pillar__bar" aria-hidden="true"></span>Transparência</span>
+          <span class="bb-pillar"><span class="bb-pillar__bar" aria-hidden="true"></span>Comprometimento</span>
+        </div>
+        <div class="bb-cover__meta">
+          <div>
+            <strong>DF Business Ltda.</strong>
+            Soluções Empresariais
+          </div>
+          <div>
+            <strong>Cachoeira Paulista, SP</strong>
+            (12) 99127-5001 · dfbusiness.com.br
+          </div>
+          <div>
+            <strong>Pacote Oficial</strong>
+            11 SVGs em Curvas · 11 PNGs · Papelaria
+          </div>
+        </div>
+      </div>
+
+      <div class="bb-monument">
+        <div class="bb-monument__stage">
+          <img src="logos/df-business-principal-tagline.svg" alt="Logotipo oficial DF Business — Soluções Empresariais">
+        </div>
+        <div class="bb-monument__specs">
+          <div class="bb-monument__spec">
+            <span>Cor-Mãe</span>
+            <code>#284B8D</code>
+          </div>
+          <div class="bb-monument__spec">
+            <span>Degradê</span>
+            <code>#42BCEE→#8ACEB7</code>
+          </div>
+          <div class="bb-monument__spec">
+            <span>Proporção</span>
+            <code>1 : 1,95 : 2,9</code>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bb-cover__bar" aria-hidden="true"></div>
+  </section>
+
+  <main class="bb-main">
+    <!-- ===================================================================
+         SEÇÃO 01 — EVOLUÇÃO FIEL DO ORIGINAL
+         =================================================================== -->
+    <section id="evolucao" class="bb-section">
+      <div class="bb-sec-head">
+        <div>
+          <div class="bb-sec-num">01 · Fidelidade e Evolução</div>
+          <h2>Evolução Fiel à Marca Original</h2>
+        </div>
+        <p class="bb-sec-desc">
+          Em vez de descaracterizar a identidade já reconhecida pelos clientes, a versão v2.0 reconstrói o logotipo original
+          com precisão vetorial, alinhamento óptico e versatilidade completa para digital e impressão.
+        </p>
+      </div>
+
+      <div class="evo-grid">
+        <article class="evo-card">
+          <div class="evo-card__top">
+            <strong>Marca Atual (Referência Original)</strong>
+            <span class="evo-tag">Antes · Raster WebP</span>
+          </div>
+          <div class="evo-stage">
+            <img class="evo-stage__orig" src="referencia-original/logo-original-dfbusiness.webp" alt="Logotipo original atual da DF Business">
+            <img class="evo-stage__fav" src="referencia-original/favicon-original-dfbusiness.png" alt="Ícone original atual da DF Business">
+          </div>
+          <div class="evo-card__foot">
+            <ul>
+              <li>Identidade visual já consolidada com 3 barras arredondadas em degradê ciano–menta e tipografia amigável em <strong>#284B8D</strong>.</li>
+              <li>Disponível apenas como imagem rasterizada (pixelada ao ampliar), sem variações negativas, horizontais ou monocromáticas padronizadas.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="evo-card evo-card--new">
+          <div class="evo-card__top">
+            <strong>Remasterização Oficial (v2.0)</strong>
+            <span class="evo-tag evo-tag--new">Depois · 100% Vetor</span>
+          </div>
+          <div class="evo-stage">
+            <img class="evo-stage__new" src="logos/df-business-principal.svg" alt="Logotipo remasterizado DF Business v2.0">
+            <div class="evo-stage__icons">
+              <img src="logos/df-business-monograma.svg" alt="Monograma DF remasterizado">
+              <img src="logos/df-business-favicon.svg" alt="Favicon DF Business v2.0">
+            </div>
+          </div>
+          <div class="evo-card__foot">
+            <ul>
+              <li><strong>Fidelidade máxima:</strong> mesma cor Azul Royal DF (<code>#284B8D</code>), mesmo degradê (<code>#42BCEE → #8ACEB7</code>) e proporção fiel <code>1u : 1,95u : 2,90u</code>.</li>
+              <li><strong>Rigor vetorial:</strong> 11 SVGs com tipografia convertida em curvas (<code>&lt;path&gt;</code>) + 11 PNGs em 300 DPI — nitidez perfeita de 16 px a fachadas.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="meaning-grid">
+        <div class="meaning-card">
+          <div class="meaning-card__icon" aria-hidden="true">
+            <span class="m-bar m-bar--1 m-bar--cyan"></span>
+            <span class="m-bar m-bar--2"></span>
+            <span class="m-bar m-bar--3"></span>
+          </div>
+          <h3>Haste 1 · Base</h3>
+          <p>Escuta ativa, clareza na demanda e diagnóstico objetivo das necessidades empresariais.</p>
+        </div>
+        <div class="meaning-card">
+          <div class="meaning-card__icon" aria-hidden="true">
+            <span class="m-bar m-bar--1"></span>
+            <span class="m-bar m-bar--2 m-bar--aqua"></span>
+            <span class="m-bar m-bar--3"></span>
+          </div>
+          <h3>Haste 2 · Estrutura</h3>
+          <p>Planejamento técnico, transparência comercial e organização em cada etapa.</p>
+        </div>
+        <div class="meaning-card">
+          <div class="meaning-card__icon" aria-hidden="true">
+            <span class="m-bar m-bar--1"></span>
+            <span class="m-bar m-bar--2"></span>
+            <span class="m-bar m-bar--3 m-bar--mint"></span>
+          </div>
+          <h3>Haste 3 · Evolução</h3>
+          <p>Entrega consistente, comprometimento com prazos e crescimento sustentável.</p>
+        </div>
+        <div class="meaning-card">
+          <div class="meaning-card__df" aria-hidden="true">df</div>
+          <h3>Assinatura df business</h3>
+          <p>Formas arredondadas em Azul Royal DF unem solidez institucional e atendimento próximo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 02 — MALHA CONSTRUTIVA, ÁREA DE PROTEÇÃO E REDUÇÃO MÍNIMA
+         =================================================================== -->
+    <section id="construcao" class="bb-section">
+      <div class="bb-sec-head">
+        <div>
+          <div class="bb-sec-num">02 · Geometria e Proporção</div>
+          <h2>Malha Construtiva, Respiro e Redução Mínima</h2>
+        </div>
+        <p class="bb-sec-desc">
+          Todas as medidas derivam do módulo <strong>u</strong> (largura de uma haste do símbolo). A área de proteção
+          mínima de <strong>1,5 u</strong> impede que textos ou bordas comprometam a leitura da marca.
+        </p>
+      </div>
+
+      <div class="grid-spec-layout">
+        <div class="blueprint-box">
+          <svg viewBox="0 0 640 396" role="img" aria-label="Diagrama técnico de malha construtiva e área de proteção do logotipo DF Business">
+            <defs>
+              <pattern id="bp-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(138,206,183,0.09)" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="640" height="396" rx="12" fill="url(#bp-grid)"/>
+
+            <!-- Rótulo superior acima da área de proteção -->
+            <text x="116" y="30" fill="#8ACEB7" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">ÁREA DE PROTEÇÃO MÍNIMA = 1,5 u (4 LADOS)</text>
+
+            <!-- Área de Proteção 1.5u -->
+            <rect x="116" y="42" width="408" height="278" rx="10" fill="rgba(66,188,238,0.05)" stroke="#42BCEE" stroke-width="1.4" stroke-dasharray="6 5"/>
+
+            <!-- Palco branco interno para fidelidade total da marca no blueprint -->
+            <rect x="172" y="84" width="296" height="194" rx="12" fill="#FFFFFF" opacity="0.98"/>
+            <image href="logos/df-business-principal.svg" x="186" y="92" width="268" height="178"/>
+
+            <!-- Cotas técnicas limpas sem sobreposição -->
+            <g stroke="#8ACEB7" stroke-width="1.3">
+              <!-- Cota superior 1,5u -->
+              <line x1="320" y1="42" x2="320" y2="84"/>
+              <line x1="314" y1="42" x2="326" y2="42"/>
+              <line x1="314" y1="84" x2="326" y2="84"/>
+              <!-- Cota esquerda 1,5u -->
+              <line x1="116" y1="181" x2="172" y2="181"/>
+              <line x1="116" y1="175" x2="116" y2="187"/>
+              <line x1="172" y1="175" x2="172" y2="187"/>
+              <!-- Cota direita altura 2,90u (fora do retângulo tracejado para 0 sobreposição) -->
+              <line x1="544" y1="110" x2="544" y2="202"/>
+              <line x1="538" y1="110" x2="550" y2="110"/>
+              <line x1="538" y1="202" x2="550" y2="202"/>
+            </g>
+            <text x="332" y="67" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">1,5 u</text>
+            <text x="125" y="172" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">1,5 u</text>
+            <text x="556" y="160" fill="#8ACEB7" font-family="JetBrains Mono, monospace" font-size="11" font-weight="600">2,90 u</text>
+
+            <!-- Mini esquema proporcional das 3 barras abaixo da área de proteção -->
+            <g transform="translate(116,342)">
+              <rect x="0" y="20" width="12" height="12" rx="6" fill="#42BCEE"/>
+              <rect x="16" y="8" width="12" height="24" rx="6" fill="#69C6D9"/>
+              <rect x="32" y="-4" width="12" height="36" rx="6" fill="#8ACEB7"/>
+              <text x="58" y="21" fill="#CFE2FA" font-family="JetBrains Mono, monospace" font-size="11">H1 = 1,00 u  ·  H2 = 1,95 u  ·  H3 = 2,90 u  ·  gap = 0,28 u</text>
+            </g>
+          </svg>
+          <div class="blueprint-legend">
+            <span><strong>Módulo u:</strong> largura de 1 haste</span>
+            <span><strong>Raio:</strong> 0,50 u (pílula)</span>
+            <span><strong>Gap símbolo→df:</strong> 0,28 u</span>
+            <span><strong>Alinhamento:</strong> business alinhado à haste 1</span>
+          </div>
+        </div>
+
+        <div class="spec-side">
+          <div class="spec-panel">
+            <h3>Proporções Exatas do Símbolo</h3>
+            <table class="spec-table">
+              <thead>
+                <tr>
+                  <th>Elemento</th>
+                  <th>Medida</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Largura da haste</td>
+                  <td>1,00 u</td>
+                </tr>
+                <tr>
+                  <td>Espaço entre hastes</td>
+                  <td>0,28 u</td>
+                </tr>
+                <tr>
+                  <td>Alturas H1 / H2 / H3</td>
+                  <td>1,00 / 1,95 / 2,90 u</td>
+                </tr>
+                <tr>
+                  <td>Distância até "df"</td>
+                  <td>0,28 u</td>
+                </tr>
+                <tr>
+                  <td>Área de proteção</td>
+                  <td>1,50 u (4 lados)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="spec-panel">
+            <h3>Redução Mínima Permitida</h3>
+            <table class="spec-table">
+              <thead>
+                <tr>
+                  <th>Versão</th>
+                  <th>Impresso</th>
+                  <th>Digital</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Principal</td>
+                  <td>24 mm</td>
+                  <td>110 px</td>
+                </tr>
+                <tr>
+                  <td>Com Slogan</td>
+                  <td>42 mm</td>
+                  <td>190 px</td>
+                </tr>
+                <tr>
+                  <td>Horizontal</td>
+                  <td>30 mm</td>
+                  <td>140 px</td>
+                </tr>
+                <tr>
+                  <td>Monograma / Ícone</td>
+                  <td>8 mm</td>
+                  <td>16 px</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 03 — SISTEMA COMPLETO DE ASSINATURAS (11 VERSÕES)
+         =================================================================== -->
+    <section id="versoes" class="bb-section">
+      <div class="bb-sec-head">
+        <div>
+          <div class="bb-sec-num">03 · Sistema de Assinaturas</div>
+          <h2>11 Versões Oficiais em Curvas Vetoriais</h2>
+        </div>
+        <p class="bb-sec-desc">
+          Cada arquivo abaixo é um vetor independente em <code>&lt;path&gt;</code> (nunca troca de fonte em outros computadores)
+          com exportação PNG em alta resolução pronta para uso imediato.
+        </p>
+      </div>
+
+      <h3 class="bb-subhead">Assinaturas Principais e Horizontais</h3>
+      <div class="logo-gallery">
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--light">
+            <img src="logos/df-business-principal.svg" alt="DF Business — Logotipo Principal Empilhado">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Principal Empilhada (Preferencial)</h4>
+              <p class="logo-card__use">Assinatura padrão em documentos, capas, apresentações e materiais institucionais.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-principal.svg" download>Baixar SVG</a>
+              <a class="dl-pill" href="logos/png/df-business-principal.png" download>Baixar PNG</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--light">
+            <img src="logos/df-business-principal-tagline.svg" alt="DF Business — Logotipo Principal com Slogan Soluções Empresariais">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Principal com Slogan (Soluções Empresariais)</h4>
+              <p class="logo-card__use">Capas institucionais, apresentações comerciais e materiais de destaque.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-principal-tagline.svg" download>Baixar SVG</a>
+              <a class="dl-pill" href="logos/png/df-business-principal-tagline.png" download>Baixar PNG</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--light logo-stage--horiz">
+            <img src="logos/df-business-horizontal.svg" alt="DF Business — Logotipo Horizontal Claro">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Horizontal Corporativa (Fundo Claro)</h4>
+              <p class="logo-card__use">Cabeçalhos digitais, papel timbrado, propostas comerciais e frente do cartão.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-horizontal.svg" download>Baixar SVG</a>
+              <a class="dl-pill" href="logos/png/df-business-horizontal.png" download>Baixar PNG</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--dark logo-stage--horiz">
+            <img src="logos/df-business-horizontal-branca.svg" alt="DF Business — Logotipo Horizontal Negativo">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Horizontal Negativa (Fundo Escuro + Gradiente)</h4>
+              <p class="logo-card__use">Capas sociais, apresentações escuras, rodapés e fundos em Azul Noite DF.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-horizontal-branca.svg" download>Baixar SVG</a>
+              <a class="dl-pill" href="logos/png/df-business-horizontal-branca.png" download>Baixar PNG</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="bb-subhead">Versões Monocromáticas e de Impressão Especial</h3>
+      <div class="logo-gallery logo-gallery--4">
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--soft">
+            <img src="logos/df-business-azul.svg" alt="DF Business — Versão Monocromática Azul Royal">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Monocromática Azul</h4>
+              <p class="logo-card__use">1 cor oficial <code>#284B8D</code> para brindes e impressos.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-azul.svg" download>SVG</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--dark">
+            <img src="logos/df-business-branca.svg" alt="DF Business — Versão Negativa Branca 1 Cor">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Negativa Branca (1 Cor)</h4>
+              <p class="logo-card__use">100% <code>#FFFFFF</code> para serigrafia, laser e fundos escuros.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-branca.svg" download>SVG</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--light">
+            <img src="logos/df-business-preta.svg" alt="DF Business — Versão Monocromática Preta 100% K">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Preta (100% K)</h4>
+              <p class="logo-card__use">Contratos P&amp;B, carimbos e gravação monocromática.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-preta.svg" download>SVG</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--royal logo-stage--horiz">
+            <img src="logos/df-business-horizontal-monocromatica-branca.svg" alt="DF Business — Horizontal Monocromática Branca">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Horizontal 1 Cor Branca</h4>
+              <p class="logo-card__use">Faixas estreitas escuras sem gradiente.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-horizontal-monocromatica-branca.svg" download>SVG</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="bb-subhead">Símbolo, Monograma DF e Favicon</h3>
+      <div class="logo-gallery logo-gallery--3">
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--soft logo-stage--icon">
+            <img src="logos/df-business-simbolo.svg" alt="DF Business — Símbolo Isolado das 3 Barras">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Símbolo Isolado (3 Barras)</h4>
+              <p class="logo-card__use">Selos, marca d'água e aplicações gráficas de apoio.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-simbolo.svg" download>Baixar SVG</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--soft logo-stage--icon">
+            <img src="logos/df-business-monograma.svg" alt="DF Business — Monograma DF">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Monograma DF (Evolução do Ícone)</h4>
+              <p class="logo-card__use">Avatares circulares, WhatsApp Business e selos institucionais.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-monograma.svg" download>SVG</a>
+              <a class="dl-pill" href="logos/png/df-business-monograma-512.png" download>PNG 512px</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="logo-card">
+          <div class="logo-stage logo-stage--soft logo-stage--icon">
+            <img src="logos/df-business-favicon.svg" alt="DF Business — Favicon e App Icon">
+          </div>
+          <div class="logo-card__info">
+            <div>
+              <h4 class="logo-card__title">Favicon / App Icon</h4>
+              <p class="logo-card__use">Aba do navegador, ícone mobile e avatar escuro 800×800 px.</p>
+            </div>
+            <div class="logo-card__actions">
+              <a class="dl-pill" href="logos/df-business-favicon.svg" download>SVG</a>
+              <a class="dl-pill" href="logos/png/df-business-avatar-800.png" download>PNG 800px</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 04 — UNIVERSO CROMÁTICO INTERATIVO
+         =================================================================== -->
+    <section id="cores" class="bb-section">
+      <div class="bb-sec-head">
+        <div>
+          <div class="bb-sec-num">04 · Universo Cromático</div>
+          <h2>Paleta Oficial e Proporção de Uso</h2>
+        </div>
+        <p class="bb-sec-desc">
+          Cores extraídas diretamente do logotipo original e calibradas para contraste acessível <strong>WCAG 2.2 AA/AAA</strong>.
+          Clique em qualquer cartão para copiar o código HEX.
+        </p>
+      </div>
+
+      <div class="ratio-bar" role="group" aria-label="Proporção recomendada de uso das cores: 60% claros, 30% azuis institucionais, 10% degradê ciano-menta">
+        <div class="ratio-bar__seg ratio-bar__60">
+          <span>60% Superfícies Claras</span>
+          <span>#FFFFFF · #F5F8FC</span>
+        </div>
+        <div class="ratio-bar__seg ratio-bar__30">
+          <span>30% Azuis DF</span>
+          <span>#284B8D · #0D1E40</span>
+        </div>
+        <div class="ratio-bar__seg ratio-bar__10">
+          <span>10% Acento</span>
+        </div>
+      </div>
+
+      <h3 class="bb-subhead">Cores Primárias da Marca</h3>
+      <div class="swatch-grid">
+        <button type="button" class="swatch" data-copy="#284B8D">
+          <span class="swatch__chip sw-royal">
+            <span class="swatch__hex">#284B8D</span>
+            <span class="swatch__wcag">AAA 8.5:1</span>
+          </span>
+          <span class="swatch__body">
+            <span class="swatch__name">Azul Royal DF</span>
+            <span class="swatch__codes">RGB 40, 75, 141 · CMYK 92, 72, 12, 4<br>Pantone Ref.: 287 C</span>
+            <span class="swatch__role">Cor oficial do logotipo <strong>df business</strong> e títulos nobres.</span>
+          </span>
+        </button>
+
+        <button type="button" class="swatch" data-copy="#173063">
+          <span class="swatch__chip sw-deep">
+            <span class="swatch__hex">#173063</span>
+            <span class="swatch__wcag">AAA 13.2:1</span>
+          </span>
+          <span class="swatch__body">
+            <span class="swatch__name">Azul Profundo DF</span>
+            <span class="swatch__codes">RGB 23, 48, 99 · CMYK 98, 82, 26, 22<br>Pantone Ref.: 288 C</span>
+            <span class="swatch__role">Profundidade de degradês escuros e cabeçalhos de impacto.</span>
+          </span>
+        </button>
+
+        <button type="button" class="swatch" data-copy="#0D1E40">
+          <span class="swatch__chip sw-night">
+            <span class="swatch__hex">#0D1E40</span>
+            <span class="swatch__wcag">AAA 16.5:1</span>
+          </span>
+          <span class="swatch__body">
+            <span class="swatch__name">Azul Noite DF</span>
+            <span class="swatch__codes">RGB 13, 30, 64 · CMYK 100, 88, 38, 42<br>Pantone Ref.: 289 C</span>
+            <span class="swatch__role">Verso do cartão, capas institucionais e fundos escuros.</span>
+          </span>
+        </button>
+
+        <button type="button" class="swatch" data-copy="#42BCEE">
+          <span class="swatch__chip sw-cyan">
+            <span class="swatch__hex swatch__hex--dark">#42BCEE</span>
+            <span class="swatch__wcag swatch__wcag--light">Símbolo</span>
+          </span>
+          <span class="swatch__body">
+            <span class="swatch__name">Ciano Celeste</span>
+            <span class="swatch__codes">RGB 66, 188, 238 · CMYK 66, 6, 0, 0<br>Pantone Ref.: 298 C</span>
+            <span class="swatch__role">Base fiel do degradê das 3 barras e detalhes sobre escuro.</span>
+          </span>
+        </button>
+
+        <button type="button" class="swatch" data-copy="#69C6D9">
+          <span class="swatch__chip sw-aqua">
+            <span class="swatch__hex swatch__hex--dark">#69C6D9</span>
+            <span class="swatch__wcag swatch__wcag--light">Símbolo</span>
+          </span>
+          <span class="swatch__body">
+            <span class="swatch__name">Turquesa Ponte</span>
+            <span class="swatch__codes">RGB 105, 198, 217 · CMYK 54, 4, 14, 0<br>Pantone Ref.: 3115 C</span>
+            <span class="swatch__role">Transição central suave entre ciano e menta no símbolo.</span>
+          </span>
+        </button>
+
+        <button type="button" class="swatch" data-copy="#8ACEB7">
+          <span class="swatch__chip sw-mint">
+            <span class="swatch__hex swatch__hex--dark">#8ACEB7</span>
+            <span class="swatch__wcag swatch__wcag--light">Símbolo</span>
+          </span>
+          <span class="swatch__body">
+            <span class="swatch__name">Menta Água</span>
+            <span class="swatch__codes">RGB 138, 206, 183 · CMYK 46, 0, 32, 0<br>Pantone Ref.: 564 C</span>
+            <span class="swatch__role">Topo fiel do degradê das 3 barras e acentos em fundos escuros.</span>
+          </span>
+        </button>
+      </div>
+
+      <h3 class="bb-subhead">Apoio Institucional e Neutros (WCAG 2.2 AA)</h3>
+      <div class="swatch-grid swatch-grid--4">
+        <button type="button" class="swatch" data-copy="#0B7275">
+          <span class="swatch__chip sw-teal">
+            <span class="swatch__hex">#0B7275</span>
+            <span class="swatch__wcag">AA 5.7:1</span>
+          </span>
+          <span class="swatch__body">
+            <span class="swatch__name">Turquesa AA</span>
+            <span class="swatch__role">Cargos, selos e subtítulos sobre branco.</span>
+          </span>
+        </button>
+
+        <button type="button" class="swatch" data-copy="#141D2E">
+          <span class="swatch__chip sw-ink">
+            <span class="swatch__hex">#141D2E</span>
+            <span class="swatch__wcag">AAA 16.9:1</span>
+          </span>
+          <span class="swatch__body">
+            <span class="swatch__name">Grafite DF</span>
+            <span class="swatch__role">Texto corrido principal em documentos.</span>
+          </span>
+        </button>
+
+        <button type="button" class="swatch" data-copy="#475569">
+          <span class="swatch__chip sw-slate">
+            <span class="swatch__hex">#475569</span>
+            <span class="swatch__wcag">AAA 7.6:1</span>
+          </span>
+          <span class="swatch__body">
+            <span class="swatch__name">Ardósia</span>
+            <span class="swatch__role">Descrições, contatos e legendas.</span>
+          </span>
+        </button>
+
+        <button type="button" class="swatch" data-copy="#F5F8FC">
+          <span class="swatch__chip swatch__chip--border sw-snow">
+            <span class="swatch__hex swatch__hex--dark">#F5F8FC</span>
+            <span class="swatch__wcag swatch__wcag--light">Superfície</span>
+          </span>
+          <span class="swatch__body">
+            <span class="swatch__name">Superfície Neve</span>
+            <span class="swatch__role">Fundos suaves de lâminas e tabelas.</span>
+          </span>
+        </button>
+      </div>
+
+      <div class="grad-showcase">
+        <div>
+          <h3>Degradê Assinatura Oficial</h3>
+          <span>Uso exclusivo no símbolo das 3 barras, filetes de acabamento e detalhes gráficos — nunca em texto corrido.</span>
+        </div>
+        <code>linear-gradient(135deg, #42BCEE 0%, #69C6D9 52%, #8ACEB7 100%)</code>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 05 — SISTEMA TIPOGRÁFICO
+         =================================================================== -->
+    <section id="tipografia" class="bb-section">
+      <div class="bb-sec-head">
+        <div>
+          <div class="bb-sec-num">05 · Tipografia</div>
+          <h2>Tipografia da Marca e Comunicação Institucional</h2>
+        </div>
+        <p class="bb-sec-desc">
+          O sistema separa com clareza as fontes arredondadas exclusivas do logotipo (sempre em curvas) da família
+          institucional utilizada em propostas, apresentações e materiais digitais.
+        </p>
+      </div>
+
+      <div class="typo-grid">
+        <article class="typo-card typo-card--brand">
+          <div>
+            <span class="typo-card__role">Exclusiva do Logotipo · Monograma</span>
+            <div class="typo-card__sample typo-sample--fredoka">df · Fredoka</div>
+            <p class="typo-note">
+              Geometria arredondada e robusta que reproduz com fidelidade o traço original do monograma <strong>df</strong>.
+              Sempre utilizada convertida em curvas vetoriais.
+            </p>
+          </div>
+          <div class="typo-card__abc typo-sample--fredoka">a b c d e f g h i j k l m n o p q r s t u v w x y z · 0 1 2 3 4 5 6 7 8 9</div>
+        </article>
+
+        <article class="typo-card typo-card--brand">
+          <div>
+            <span class="typo-card__role">Exclusiva do Logotipo · Assinatura</span>
+            <div class="typo-card__sample typo-sample--quicksand">business</div>
+            <p class="typo-note">
+              <strong>Quicksand Bold</strong>: terminais arredondados limpos que harmonizam com o monograma <strong>df</strong>
+              e mantêm leitura nítida em qualquer redução.
+            </p>
+          </div>
+          <div class="typo-card__abc typo-sample--quicksand">a b c d e f g h i j k l m n o p q r s t u v w x y z · 0 1 2 3 4 5 6 7 8 9</div>
+        </article>
+
+        <article class="typo-card">
+          <div>
+            <span class="typo-card__role">Institucional · Títulos e Capas</span>
+            <div class="typo-card__sample typo-sample--jakarta">Plus Jakarta Sans</div>
+            <div class="typo-weights">
+              <span class="typo-weight">SemiBold 600</span>
+              <span class="typo-weight">Bold 700</span>
+              <span class="typo-weight">ExtraBold 800</span>
+            </div>
+          </div>
+          <div class="typo-card__abc">Soluções Empresariais com clareza, solidez e precisão em propostas e apresentações.</div>
+        </article>
+
+        <article class="typo-card">
+          <div>
+            <span class="typo-card__role">Institucional · Texto, Tabelas e Dados</span>
+            <div class="typo-card__sample typo-sample--inter">Inter + JetBrains</div>
+            <div class="typo-weights">
+              <span class="typo-weight">Regular 400</span>
+              <span class="typo-weight">Medium 500</span>
+              <span class="typo-weight">SemiBold 600</span>
+              <span class="typo-weight">Office: Segoe UI / Arial</span>
+            </div>
+          </div>
+          <div class="typo-card__abc">Textos corridos, tabelas de proposta comercial, contatos e números alinhados (<code>0917.2026 · R$ 38.000,00</code>).</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 06 — FUNDOS APROVADOS E RESTRIÇÕES DE USO
+         =================================================================== -->
+    <section id="regras" class="bb-section">
+      <div class="bb-sec-head">
+        <div>
+          <div class="bb-sec-num">06 · Integridade Visual</div>
+          <h2>Aplicação sobre Fundos e Restrições (O que NÃO fazer)</h2>
+        </div>
+        <p class="bb-sec-desc">
+          Respeitar a versão correta para cada fundo e evitar distorções preserva o valor percebido e o reconhecimento
+          imediato da marca DF Business.
+        </p>
+      </div>
+
+      <h3 class="bb-subhead">Fundos Institucionais Aprovados</h3>
+      <div class="bg-test-grid">
+        <div class="bg-test bg-test--white">
+          <img src="logos/df-business-principal.svg" alt="Logotipo DF Business sobre fundo branco">
+          <span class="bg-test__cap bg-cap--ice">Branco #FFFFFF</span>
+        </div>
+        <div class="bg-test bg-test--ice">
+          <img src="logos/df-business-principal.svg" alt="Logotipo DF Business sobre fundo gelo">
+          <span class="bg-test__cap bg-cap--white">Gelo #E8F3FC</span>
+        </div>
+        <div class="bg-test bg-test--night">
+          <img src="logos/df-business-horizontal-branca.svg" alt="Logotipo negativo DF Business sobre Azul Noite">
+          <span class="bg-test__cap bg-cap--dark">Azul Noite #0D1E40</span>
+        </div>
+        <div class="bg-test bg-test--royal">
+          <img src="logos/df-business-branca.svg" alt="Logotipo branco 1 cor sobre Azul Royal">
+          <span class="bg-test__cap bg-cap--dark">Azul Royal #284B8D</span>
+        </div>
+      </div>
+
+      <h3 class="bb-subhead">Usos Proibidos</h3>
+      <div class="dont-grid">
+        <div class="dont-card">
+          <div class="dont-stage">
+            <span class="dont-badge" aria-hidden="true">×</span>
+            <img class="dont-bad--stretch" src="logos/df-business-principal.svg" alt="Exemplo incorreto: logotipo distorcido">
+          </div>
+          <div class="dont-card__txt">
+            <strong>Não distorcer proporções</strong>
+            Nunca esticar ou achatar o logotipo fora da escala proporcional.
+          </div>
+        </div>
+
+        <div class="dont-card">
+          <div class="dont-stage">
+            <span class="dont-badge" aria-hidden="true">×</span>
+            <img class="dont-bad--tilt" src="logos/df-business-principal.svg" alt="Exemplo incorreto: logotipo inclinado">
+          </div>
+          <div class="dont-card__txt">
+            <strong>Não rotacionar ou inclinar</strong>
+            As três barras e a assinatura permanecem sempre alinhadas à horizontal.
+          </div>
+        </div>
+
+        <div class="dont-card">
+          <div class="dont-stage">
+            <span class="dont-badge" aria-hidden="true">×</span>
+            <img class="dont-bad--recolor" src="logos/df-business-principal.svg" alt="Exemplo incorreto: cores alteradas">
+          </div>
+          <div class="dont-card__txt">
+            <strong>Não alterar a paleta oficial</strong>
+            Proibido trocar as cores ou inverter a direção do degradê ciano→menta.
+          </div>
+        </div>
+
+        <div class="dont-card">
+          <div class="dont-stage dont-stage--dark">
+            <span class="dont-badge" aria-hidden="true">×</span>
+            <img src="logos/df-business-principal.svg" alt="Exemplo incorreto: versão azul sobre fundo escuro">
+          </div>
+          <div class="dont-card__txt">
+            <strong>Não aplicar azul sobre fundo escuro</strong>
+            Em fundos escuros, usar exclusivamente a versão negativa branca.
+          </div>
+        </div>
+
+        <div class="dont-card">
+          <div class="dont-stage">
+            <span class="dont-badge" aria-hidden="true">×</span>
+            <img class="dont-bad--shadow" src="logos/df-business-principal.svg" alt="Exemplo incorreto: sombra pesada">
+          </div>
+          <div class="dont-card__txt">
+            <strong>Não adicionar sombras pesadas</strong>
+            Evitar sombras projetadas fortes, contornos ou efeitos neon.
+          </div>
+        </div>
+
+        <div class="dont-card">
+          <div class="dont-stage">
+            <span class="dont-badge" aria-hidden="true">×</span>
+            <img class="dont-bad--cramp" src="logos/df-business-principal.svg" alt="Exemplo incorreto: invasão da área de proteção">
+          </div>
+          <div class="dont-card__txt">
+            <strong>Não invadir a área de proteção</strong>
+            Manter sempre o respiro mínimo de 1,5 u ao redor da assinatura.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 07 — ELEMENTOS GRÁFICOS INSTITUCIONAIS
+         =================================================================== -->
+    <section class="bb-section">
+      <div class="bb-sec-head">
+        <div>
+          <div class="bb-sec-num">07 · Linguagem Gráfica</div>
+          <h2>Supergrafismo e Filete de Assinatura</h2>
+        </div>
+        <p class="bb-sec-desc">
+          Elementos proprietários derivados diretamente das três barras ascendentes para criar unidade visual em capas,
+          papelaria, apresentações e comunicação digital.
+        </p>
+      </div>
+
+      <div class="elem-grid">
+        <article class="elem-card">
+          <div class="elem-stage elem-stage--light">
+            <img class="elem-wm-img" src="elementos-graficos/padrao-barras-marca-dagua.svg" alt="Padrão marca d'água das 3 barras DF Business">
+          </div>
+          <div class="elem-card__foot">
+            <strong>Supergrafismo Marca d'Água (6% a 12%)</strong>
+            Aplicado em cantos inferiores de papel timbrado, verso de cartão e capas executivas sem disputar leitura com o texto.
+          </div>
+        </article>
+
+        <article class="elem-card">
+          <div class="elem-stage elem-stage--dark elem-stage--stack">
+            <img class="elem-filete-img" src="elementos-graficos/filete-assinatura.svg" alt="Filete gradiente institucional DF Business">
+            <img class="elem-logo-img" src="logos/df-business-horizontal-branca.svg" alt="Logotipo horizontal negativo acompanhado do filete">
+          </div>
+          <div class="elem-card__foot">
+            <strong>Filete Gradiente Institucional (4 px a 8 px)</strong>
+            Acabamento superior ou inferior que costura todas as peças oficiais da marca (<code>#0D1E40 → #284B8D → #42BCEE → #8ACEB7</code>).
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SEÇÃO 08 — GALERIA DE APLICAÇÕES REAIS (ESTÚDIO)
+         =================================================================== -->
+    <section id="aplicacoes" class="bb-section">
+      <div class="bb-sec-head">
+        <div>
+          <div class="bb-sec-num">08 · Papelaria e Aplicações Reais</div>
+          <h2>A Marca DF Business na Prática</h2>
+        </div>
+        <p class="bb-sec-desc">
+          Peças reais prontas para produção gráfica e uso imediato — todas com acabamento corporativo de alto padrão,
+          dados oficiais e posicionamento focado em <strong>Soluções Empresariais</strong>.
+        </p>
+      </div>
+
+      <!-- 1. CARTÃO DE VISITAS -->
+      <article class="app-showcase">
+        <div class="app-showcase__head">
+          <div>
+            <h3>Cartão de Visitas Corporativo (90 × 50 mm)</h3>
+            <p>Frente limpa em branco com filete gradiente e QR institucional; verso em Azul Noite → Azul Royal com marca negativa.</p>
+          </div>
+          <a class="dl-pill" href="pecas-referencia/cartao-visitas.svg" target="_blank" rel="noopener">Abrir Vetor SVG</a>
+        </div>
+        <div class="app-mat">
+          <img src="pecas-referencia/cartao-visitas.svg" alt="Cartão de Visitas DF Business — Frente e Verso 90x50 mm">
+        </div>
+      </article>
+
+      <!-- 2. PAPEL TIMBRADO / PROPOSTA COMERCIAL A4 -->
+      <article class="app-showcase">
+        <div class="app-showcase__head">
+          <div>
+            <h3>Papel Timbrado &amp; Proposta Comercial (A4 — 210 × 297 mm)</h3>
+            <p>Cabeçalho institucional limpo, hierarquia executiva de tabela, faixa de valor total em Azul Royal e marca d'água discreta.</p>
+          </div>
+          <a class="dl-pill" href="pecas-referencia/papel-timbrado.svg" target="_blank" rel="noopener">Abrir Vetor A4 (SVG)</a>
+        </div>
+        <div class="letterhead-grid">
+          <div class="letterhead-frame">
+            <img src="pecas-referencia/papel-timbrado.svg" alt="Papel Timbrado e Proposta Comercial A4 DF Business">
+          </div>
+          <div class="letterhead-notes">
+            <div class="note-item">
+              <strong>Cabeçalho de Alta Clareza</strong>
+              <span>Filete gradiente de 7 pt, logotipo horizontal oficial à esquerda e identificação completa da DF Business Ltda. à direita.</span>
+            </div>
+            <div class="note-item">
+              <strong>Tabela Comercial Estruturada</strong>
+              <span>Cabeçalho em Azul Gelo com texto em Azul Royal DF, valores alinhados à direita e destaque de total em barra escura de alto contraste.</span>
+            </div>
+            <div class="note-item">
+              <strong>Assinatura e Marca d'Água</strong>
+              <span>Supergrafismo das 3 barras em 5,5% de opacidade no canto inferior direito e rodapé com telefone, e-mail e domínio oficial.</span>
+            </div>
+            <div class="note-item">
+              <strong>Pronto para Impressão e PDF</strong>
+              <span>Fundo branco econômico para impressão em escritório, preservando elegância e legibilidade em papel ou envio digital.</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. CAPA SOCIAL + AVATARES + ABA DE NAVEGADOR -->
+      <article class="app-showcase">
+        <div class="app-showcase__head">
+          <div>
+            <h3>Presença Digital: Capa Institucional, Avatares e Favicon</h3>
+            <p>Banner para LinkedIn / YouTube (1584 × 396 px), versões de foto de perfil e exibição em aba de navegador.</p>
+          </div>
+          <a class="dl-pill" href="pecas-referencia/capa-social.svg" target="_blank" rel="noopener">Abrir Capa SVG</a>
+        </div>
+        <div class="digital-kit">
+          <div class="social-banner-wrap">
+            <img src="pecas-referencia/capa-social.svg" alt="Capa Institucional DF Business — Soluções Empresariais">
+          </div>
+          <div class="social-sub-grid">
+            <div class="avatar-strip">
+              <div class="avatar-sample avatar-sample--circle">
+                <img src="logos/df-business-monograma.svg" alt="Avatar circular Monograma DF">
+                <span>Perfil Claro · Monograma DF</span>
+              </div>
+              <div class="avatar-sample avatar-sample--squircle">
+                <img src="logos/df-business-favicon.svg" alt="Ícone escuro DF Business">
+                <span>Perfil Escuro · 3 Barras</span>
+              </div>
+              <div class="avatar-sample avatar-sample--circle">
+                <img src="logos/df-business-favicon.svg" alt="Avatar circular escuro DF Business">
+                <span>WhatsApp / LinkedIn</span>
+              </div>
+            </div>
+
+            <div class="browser-mock">
+              <div class="browser-chrome">
+                <div class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="browser-tab">
+                  <img src="logos/df-business-favicon.svg" alt="">
+                  <span>DF Business — Soluções Empresariais</span>
+                </div>
+              </div>
+              <div class="browser-url">https://dfbusiness.com.br</div>
+              <div class="browser-body">
+                Em 16 × 16 px na aba do navegador, as <strong>3 barras em degradê sobre Azul Noite</strong> mantêm reconhecimento instantâneo sem perder nitidez.
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. ASSINATURA DE E-MAIL CORPORATIVO -->
+      <article class="app-showcase">
+        <div class="app-showcase__head">
+          <div>
+            <h3>Assinatura de E-mail Corporativo</h3>
+            <p>Layout HTML compatível com Outlook, Gmail e Webmail, com PNG dedicado e fallback sólido em Azul Royal DF.</p>
+          </div>
+          <a class="dl-pill" href="pecas-referencia/assinatura-email.html" target="_blank" rel="noopener">Abrir Modelo HTML</a>
+        </div>
+        <div class="app-mat">
+          <div class="email-client">
+            <div class="email-client__bar">
+              <strong>De:</strong> Danilo Ferreira &lt;contato@dfbusiness.com.br&gt; &nbsp;·&nbsp; <strong>Assunto:</strong> Proposta Comercial — Soluções Empresariais
+            </div>
+            <div class="email-client__body">
+              <p class="email-client__msg">
+                Prezado(a), segue em anexo nossa proposta comercial detalhada. Permanecemos à disposição para alinhar qualquer especificação ou prazo.
+              </p>
+              <div class="sig-card">
+                <div class="sig-card__bar"></div>
+                <div class="sig-card__grid">
+                  <div class="sig-card__left">
+                    <img src="logos/png/df-business-email.png" alt="DF Business">
+                    <span>SOLUÇÕES EMPRESARIAIS</span>
+                  </div>
+                  <div class="sig-card__right">
+                    <div class="sig-card__name">Danilo Ferreira</div>
+                    <div class="sig-card__role">Diretoria · DF Business Ltda.</div>
+                    <div class="sig-card__meta">
+                      <strong>Tel / WhatsApp:</strong> (12) 99127-5001<br>
+                      <strong>E-mail:</strong> contato@dfbusiness.com.br<br>
+                      <strong>Localização:</strong> Cachoeira Paulista, SP · <strong>dfbusiness.com.br</strong>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5. KIT INSTITUCIONAL COMPLEMENTAR -->
+      <h3 class="bb-subhead">Desdobramentos Institucionais (Crachá, Apresentação e Pasta Executiva)</h3>
+      <div class="studio-kit">
+        <div class="kit-card">
+          <span class="kit-card__label">Identificação · Crachá</span>
+          <div class="badge-mock">
+            <div class="badge-mock__top"></div>
+            <div class="badge-mock__slot" aria-hidden="true"></div>
+            <div class="badge-mock__body">
+              <img class="badge-mock__logo" src="logos/df-business-horizontal.svg" alt="DF Business">
+              <img class="badge-mock__avatar" src="logos/df-business-monograma.svg" alt="Monograma DF">
+              <div class="badge-mock__name">Danilo Ferreira</div>
+              <div class="badge-mock__role">Diretoria · Soluções Empresariais</div>
+            </div>
+            <div class="badge-mock__foot">DF BUSINESS LTDA.</div>
+          </div>
+          <span class="kit-card__caption">Formato vertical 54 × 86 mm com filete institucional no topo.</span>
+        </div>
+
+        <div class="kit-card">
+          <span class="kit-card__label">Apresentação Corporativa · 16:9</span>
+          <div class="slide-mock">
+            <img class="slide-mock__wm" src="elementos-graficos/padrao-barras-marca-dagua.svg" alt="" aria-hidden="true">
+            <img class="slide-mock__logo" src="logos/df-business-horizontal-branca.svg" alt="DF Business">
+            <div class="slide-mock__copy">
+              <span>Apresentação Institucional</span>
+              <h4>Soluções Empresariais com Precisão e Transparência</h4>
+              <p>DF Business Ltda. · Cachoeira Paulista, SP · dfbusiness.com.br</p>
+            </div>
+          </div>
+          <span class="kit-card__caption">Capa escura 1920 × 1080 px para reuniões comerciais e apresentações executivas.</span>
+        </div>
+
+        <div class="kit-card">
+          <span class="kit-card__label">Pasta / Caderno Executivo</span>
+          <div class="folder-mock">
+            <img src="logos/df-business-branca.svg" alt="DF Business em gravação branca">
+            <span>Soluções Empresariais</span>
+          </div>
+          <span class="kit-card__caption">Acabamento fosco em Azul Noite com gravação branca 1 cor e lombada em degradê.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bb-footer">
+    <div class="bb-footer__inner">
+      <div class="bb-footer__brand">
+        <img src="logos/df-business-horizontal-branca.svg" alt="DF Business">
+        <div class="bb-footer__meta">
+          DF Business Ltda. · Soluções Empresariais · Cachoeira Paulista, SP · (12) 99127-5001 · contato@dfbusiness.com.br
+        </div>
+      </div>
+      <div class="bb-footer__meta">
+        Manual de Identidade Visual v2.0 · Todos os ativos vetoriais prontos para aprovação
+      </div>
+    </div>
+  </footer>
+
+  <div id="copy-toast" class="bb-toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('copy-toast');
+      let timer = null;
+
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add('is-open');
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          toast.classList.remove('is-open');
+        }, 2000);
+      }
+
+      document.querySelectorAll('[data-copy]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const hex = btn.getAttribute('data-copy');
+          if (!hex) return;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(hex).then(function () {
+              showToast('Cor ' + hex + ' copiada para a área de transferência');
+            });
+          } else {
+            showToast('Código da cor: ' + hex);
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
